@@ -176,7 +176,7 @@
       "rest",
       "api"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-11-26",
     "last_seen": "2026-12-05",
@@ -186,13 +186,13 @@
   "072b9f95e7b0": {
     "company": "Affirm",
     "title": "Senior Software Engineer, Backend (Trust Infra)",
-    "location": "Remote - Canada  +2 more",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8199163003",
-    "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p>The Trust Infra team elevates the security posture of our infrastructure and services by embedding security in everything from provisioning to deployment, improving developer experience through automation, and building guardrails that enable safe, rapid delivery. Artifacts owned by this team include our secrets management system, authentication and authorization, cryptography, certificate workloads, and other core security components within our Kubernetes and cloud infrastructure.<br><br><strong>What You'll Do</strong><br>\u00b7 You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery.<br>\u00b7 You will support your peers and stakeholders in the product development lifecycle by collaborating with product management, design &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.<br>\u00b7 You will proactively identify project, process, technology or business issues, advocate for them, and lead in solving them.<br>\u00b7 You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts.<br>\u00b7 You will foster a culture of quality and ownership on your team by setting or improving code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.<br>\u00b7 You will help develop talent on your team by providing feedback and guidance, and leading by example.<br><br><br><strong>What We Look For</strong><br>\u00b7 You have 4+ years of experience designing, developing and launching backend systems at scale using languages like Python or Kotlin.<br>\u00b7 You have a track record of developing highly available distributed systems using technologies like AWS, MySQL and Kubernetes.</p> <p>\u00b7 You have deep expertise of Kubernetes resource management, Helm charts, and operator patterns, centered around security workloads.<br>\u00b7 You have experience defining a technical plan for the delivery of a significant feature or system component with an elegant, simple and extensible design. You write high quality code that is easily understood and used by others.<br>\u00b7 You are proficient at making significant changes in a large code base, and have developed a suite of tools and practices that enable you and your team to do so safely.<br>\u00b7 Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.<br>\u00b7 You have strong verbal and written communication skills that su",
+    "location": "Remote - Canada",
+    "url": "https://remotelanders.com/remote-jobs/senior-software-engineer-backend-trust-infra-affirm-1e3yao",
+    "description": "",
     "contact_email": "",
-    "posted_at": "2026-11-27T09:09:04-05:00",
-    "source": "greenhouse",
-    "yoe_min": 4,
+    "posted_at": "2026-11-29",
+    "source": "remotelanders",
+    "yoe_min": null,
     "yoe_max": null,
     "opt_friendly": true,
     "sponsor_tier": "medium",
@@ -208,11 +208,12 @@
       "api",
       "mysql"
     ],
-    "age_days": 7,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-11-27",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "source_url": "https://remotelanders.com/remote-jobs/senior-software-engineer-backend-trust-infra-affirm-1e3yao"
   },
   "7cb83add7de4": {
     "company": "Expedia Group",
@@ -233,37 +234,6 @@
     "matched_skills": [],
     "age_days": 1,
     "fresh": true,
-    "first_seen": "2026-11-27",
-    "last_seen": "2026-12-05",
-    "open": true,
-    "contact_email": ""
-  },
-  "facd3c60fa35": {
-    "company": "LinkedIn",
-    "title": "Staff Software Engineer, Systems Infrastructure - Observability Engineering",
-    "location": "Bengaluru, KA, India",
-    "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000164037345",
-    "description": "This role will be based in Bangalore, India. At LinkedIn, our approach to flexible work is centered on trust and optimized for culture, connection, clarity, and the evolving needs of our business. The work location of this role is hybrid, meaning it will be performed both from home and from a LinkedIn office on select days, as determined by the business needs of the team. As part of LinkedIn's world-class engineering organization, you will build the next generation of observability infrastructure that powers how LinkedIn monitors, debugs and operates its services. Our platforms enable applications and infrastructure across LinkedIn to generate, collect, process and consume metrics, logs, traces and events at massive scale. Supporting billions of metrics and traces per minute, millions of change events and tens of petabytes of logs per day, we tackle some of the most challenging problems in distributed systems, high-throughput data processing and large-scale infrastructure. Our team builds the end-to-end observability ecosystem, spanning instrumentation frameworks, telemetry SDKs, collection and processing pipelines, time-series data systems, storage and query infrastructure. Working with technologies such as OpenTelemetry, distributed streaming systems, TSDS and MDM Geneva, we solve complex engineering challenges involving scale, performance, reliability and efficiency. Join us to work on systems that operate at the heart of LinkedIn's engineering ecosystem, collaborate with some of the best engineers in the industry and shape the future of observability at one of the world's largest technology platforms. We are looking for strong software engineers with deep computer science fundamentals and a passion for building complex systems at scale. Experience in observability is not a prerequisite. Engineers with backgrounds in distributed systems, databases, storage, streaming, networking, operating systems and large-scale infrastructure will find challenging opportunities to apply their expertise. Responsibilities Drive architecture and technical direction for large-scale distributed infrastructure powering telemetry generation, ingestion, processing and storage. Architect high-throughput data pipelines and processing systems, addressing challenges in scalability, latency, reliability, fault tolerance and resource efficiency. Lead the design and evolution of instrumentation frameworks, SDKs and telemetry collection infrastructure using OpenTelemetry. Drive the architecture of distributed processing and messaging systems, including data delivery guarantees, consistency, ordering and failure recovery. Shape the evolution of time series data platforms, including ingestion, indexing, pre-aggregation, storage and query infrastructure. Identify fundamental architectural bottlenecks and drive system-level improvements across compute, memory, networking and storage. Lead complex technical initiatives spanning multiple systems and teams, ensuring architectural ",
-    "posted_at": "2026-11-27T13:56:07.365Z",
-    "source": "smartrecruiters",
-    "yoe_min": 8,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 31,
-    "sponsor_cert": 100.0,
-    "match_score": 68,
-    "matched_skills": [
-      "python",
-      "java",
-      "go",
-      "rds",
-      "rag",
-      "data pipeline"
-    ],
-    "age_days": 7,
-    "fresh": false,
     "first_seen": "2026-11-27",
     "last_seen": "2026-12-05",
     "open": true,
@@ -324,37 +294,6 @@
       "rest",
       "rds",
       "ci/cd"
-    ],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-11-27",
-    "last_seen": "2026-12-05",
-    "open": true
-  },
-  "fdef4e12c6bc": {
-    "company": "Juniper Square",
-    "title": "Principal Engineer - India (Remote)",
-    "location": "India",
-    "url": "https://jobs.ashbyhq.com/junipersquare/92a6d781-0bfe-4712-9fd2-56e2cffb6072",
-    "description": "ABOUT JUNIPER SQUARE Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. We\u2019re the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, we\u2019ve built the scale to match our ambition. And with JunieAI, our purpose-built AI platform, we\u2019re reimagining how private markets operate, embedding intelligence across every workflow. Founder-led since 2014, backed by $350M+ in funding, and now 1,000+ employees strong, we\u2019re building a company designed to shape the future of private markets for decades to come. Our culture is built for people who want to do ambitious, meaningful work alongside exceptionally talented teammates. We think like owners, move with urgency, and take pride in solving hard problems that truly matter to our clients and the future of private markets. We believe the best ideas come from open debate, deep collaboration, and diverse perspectives, which is why we believe transparency is the default and feedback makes us stronger. If you\u2019re energized by high standards, rapid growth, and the opportunity to help define a category at a pivotal moment, come join us! Juniper Square offers employees a variety of ways to work, ranging from a fully remote experience to working full-time in one of our physical offices. We invest heavily in digital-first https://blog.junipersquare.com/juniper-square-ponders-future-of-office-with-digital-first-hybrid-workplace-strategy/ operations, allowing our teams to collaborate effectively across 27 U.S. states, 2 Canadian Provinces, India, Luxembourg, and England. We also have physical offices in San Francisco, New York City, Mumbai and Bangalore for employees who prefer to work in an office some or all of the time. ABOUT THE ROLE We are seeking a highly skilled Full Stack Principal Engineer to architect, design, and oversee the development of scalable web applications and distributed systems. The ideal candidate brings strong backend expertise in Python (FastAPI preferred) or Java, combined with solid frontend development experience using ReactJS and TypeScript. This role will lead the design and delivery of end-to-end systems\u2014from user-facing applications to backend services and cloud infrastructure. You will guide engineering teams, drive architectural decisions, and ensure best practices across the full software development lifecycle. Experience leveraging AI tools and building AI-driven solutions will be a significant advantage, especially for developing intelligent features, automation, and data-driven capabilities within products. WHAT YOU\u2019LL DO Technical Leadership - Lead the architecture and design of full-stack applications, including frontend interfaces, backend services, and cloud i",
-    "contact_email": "",
-    "posted_at": "2026-11-27T11:33:19.201+00:00",
-    "source": "ashby",
-    "yoe_min": 12,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 80,
-    "matched_skills": [
-      "python",
-      "typescript",
-      "react",
-      "java",
-      "sql",
-      "go"
     ],
     "age_days": 7,
     "fresh": false,
@@ -1466,7 +1405,7 @@
       "node",
       "node.js"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-11-30",
     "last_seen": "2026-12-05",
@@ -1497,7 +1436,7 @@
       "go",
       "golang"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-11-30",
     "last_seen": "2026-12-05",
@@ -1527,7 +1466,7 @@
       "rds",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-11-30",
     "last_seen": "2026-12-05",
@@ -1704,7 +1643,7 @@
       "ci/cd",
       "claude"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-11-30",
     "last_seen": "2026-12-05",
@@ -1796,7 +1735,7 @@
       "rds",
       "agent"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-11-30",
     "last_seen": "2026-12-05",
@@ -1827,7 +1766,7 @@
       "api",
       "postgresql"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-11-30",
     "last_seen": "2026-12-05",
@@ -1887,7 +1826,7 @@
       "rds",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-11-30",
     "last_seen": "2026-12-05",
@@ -2069,7 +2008,7 @@
       "postgres",
       "rds"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-05",
@@ -2191,7 +2130,7 @@
       "go",
       "rest"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-05",
@@ -2346,7 +2285,7 @@
       "rds",
       "kubernetes"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-05",
@@ -2377,7 +2316,7 @@
       "rag",
       "agent"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-05",
@@ -2715,7 +2654,7 @@
       "rest",
       "api"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-05",
@@ -2901,7 +2840,7 @@
       "sql",
       "go"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
@@ -3087,7 +3026,7 @@
       "lambda",
       "rds"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
@@ -3209,7 +3148,7 @@
       "rds",
       "rag"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
@@ -3302,7 +3241,7 @@
       "rds",
       "ci/cd"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
@@ -3333,7 +3272,7 @@
       "node.js",
       "api"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
@@ -3517,7 +3456,7 @@
       "aws",
       "rds"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
@@ -3579,7 +3518,7 @@
       "api",
       "aws"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
@@ -3610,7 +3549,7 @@
       "rds",
       "gcp"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
@@ -3764,7 +3703,7 @@
       "aws",
       "ec2"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
@@ -3795,7 +3734,7 @@
       "llm",
       "agent"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-05",
@@ -4199,8 +4138,8 @@
       "api",
       "rds"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -4261,8 +4200,8 @@
       "gcp",
       "kubernetes"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -4323,8 +4262,8 @@
       "gcp",
       "kubernetes"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -4690,8 +4629,8 @@
       "rds",
       "rag"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -4721,8 +4660,8 @@
       "fastapi",
       "api"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -4783,8 +4722,8 @@
       "node",
       "node.js"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -4814,8 +4753,8 @@
       "rest",
       "api"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -4876,8 +4815,8 @@
       "rds",
       "gcp"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -4998,32 +4937,6 @@
     "open": true,
     "contact_email": ""
   },
-  "449f1731f8cc": {
-    "company": "Bosch",
-    "title": "Advanced C++ Senior Developer",
-    "location": "hosur road bangalore, In",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164984738",
-    "description": "Advanced C++ Senior Developer",
-    "posted_at": "2026-12-03T09:12:38.127Z",
-    "source": "smartrecruiters",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 16,
-    "matched_skills": [
-      "ci/cd"
-    ],
-    "age_days": 2,
-    "fresh": true,
-    "first_seen": "2026-12-03",
-    "last_seen": "2026-12-05",
-    "open": true,
-    "contact_email": ""
-  },
   "75777379e49c": {
     "company": "Bosch",
     "title": "AI Data Engineer - BPM products (Celonis, Signavio, Soroco)",
@@ -5094,8 +5007,8 @@
     "sponsor_cert": null,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true,
@@ -5142,8 +5055,8 @@
     "sponsor_cert": null,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true,
@@ -5205,39 +5118,8 @@
       "s3",
       "kubernetes"
     ],
-    "age_days": 2,
-    "fresh": true,
-    "first_seen": "2026-12-03",
-    "last_seen": "2026-12-05",
-    "open": true
-  },
-  "f7477a55094c": {
-    "company": "Pure Storage",
-    "title": "Member of Technical Staff - Portworx Enterprise",
-    "location": "Bangalore, India",
-    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8415980",
-    "description": "<div class=\"content-intro\"><p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.</p> <p>This type of work\u2014work that changes the world\u2014is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.</p></div><p>&nbsp;</p> <p><strong>THE ROLE</strong></p> <p>You will join the Portworx team in Everpure, which is responsible for delivering the highest quality Portworx Enterprise products. You will be contributing clean &amp; robust code, be customer oriented and put quality first.A</p> <p><strong>WHAT YOU'LL DO</strong></p> <ul> <li>Designing and developing cloud native microservices and integrating new features to Portworx products</li> <li>Bringing a focus on design, development, unit/functional testing, code reviews, documentation, continuous integration and continuous deployment</li> <li>Debug product and performance issues in large scale clusters using AI tooling</li> <li>Collaborating with peers and stake-holders to take solutions from initial design to production</li> <li>Take full ownership of design and development activity by adapting to customer feedback and handling issues found in unit testing, system testing and customer deployments</li> <li>Experimenting with new technologies in order to push the state-of-the-art and innovate new solutions.</li> <li>We are primarily an in-office environment and therefore, you will be expected to work from the Bangalore office in compliance with Everpure's policies, unless you are on PTO, or work travel, or other approved leave.</li> </ul> <p><strong>WHAT YOU BRING</strong></p> <ul> <li>BS in Computer Science or related technical field.</li> <li>8+ years of experience in designing, developing and testing various Enterprise products components using <strong>Go</strong></li> <li>Good understanding of Microservices Architecture, and Cloud Native platforms</li> <li>Experience designing and implementing high quality, testable, maintainable, optimal, production grade microservices and more often promote it to production environment hosted in cloud by applying knowledge and experience around cloud infrastructure, deployments and continuous integration</li> <li>Designing and owning micro services to operate and scale in a distributed system architecture</li> <li>Experience working with multiple stakeholders (internal and external) from product management to customer beta partners in designing highly scalable and production quality software</li> <li>Proven design sensibility and the willingness to work in a collaborative, team oriented environment</li> <li>Expert debugging skills and ability to navigate through ambiguous probl",
-    "contact_email": "TA-Ops@purestorage.com",
-    "posted_at": "2026-12-03T04:09:49-05:00",
-    "source": "greenhouse",
-    "yoe_min": 8,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 37,
-    "sponsor_cert": 89.2,
-    "match_score": 64,
-    "matched_skills": [
-      "go",
-      "rest",
-      "api",
-      "aws",
-      "kubernetes",
-      "rag"
-    ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -5329,8 +5211,8 @@
       "llm",
       "rag"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -5360,7 +5242,7 @@
       "rag",
       "mcp"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
@@ -5453,8 +5335,8 @@
       "aws",
       "rds"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -5484,8 +5366,8 @@
       "api",
       "aws"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -5605,8 +5487,8 @@
       "microservices",
       "system design"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true,
@@ -5668,7 +5550,7 @@
       "rest",
       "api"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
@@ -5820,8 +5702,8 @@
       "api",
       "rds"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
     "open": true
@@ -5973,38 +5855,6 @@
     "open": true,
     "contact_email": ""
   },
-  "503b7fe2ebcb": {
-    "company": "Ontrac Solutions",
-    "title": "Senior Full Stack Software Engineer \u00e2\u0080\u0093 Java & GCP",
-    "location": "Remote - US Only",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
-    "source_url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
-    "source": "remoteok",
-    "description": "ABOUT ONTRAC SOLUTIONS Ontrac Solutions is a leading technology consulting firm, specializing in cutting-edge solutions that drive business transformation. We partner with organizations to modernize their infrastructure, streamline processes, and deliver tangible results. By creating value beyond the hype, we help businesses modernize technology and build new strategies that fuel growth. Our team is committed to innovation, collaboration, and excellence, empowering our clients to succeed in an evolving digital landscape. OVERVIEW Ontrac is seeking a Senior Full Stack Software Engineer to join our contractor program supporting a critical public-sector customer engagement. This role is ideal for a senior engineer with deep Java experience who builds event-driven microservices and the web interfaces that sit on top of them, and who works in an AI-forward way. You will build core platform services, the external integration layer, and the frontend that consumes them, using Claude and other agentic tools, including multi-agent orchestration, as a standard part of daily engineering practice. You will work closely with the technical lead, the mobile engineering team, and customer stakeholders from initial definition through final delivery. ENGAGEMENT \u00e2\u0080\u00a2 Duration: 12 months, with possible extension \u00e2\u0080\u00a2 Location: United States, fully remote REQUIRED CREDENTIALS \u00e2\u0080\u00a2 8+ years of professional software engineering experience, including Java and Spring Boot on the backend \u00e2\u0080\u00a2 Production delivery experience on Google Cloud Platform \u00e2\u0080\u00a2 Bachelor's degree in Computer Science or equivalent practical experience REQUIRED QUALIFICATIONS \u00e2\u0080\u00a2 Daily use of Claude and other AI coding assistants for design, implementation, testing, and review, with the judgment to verify and correct generated output \u00e2\u0080\u00a2 Hands-on experience building with multi-agent orchestration, including coordinating several agents across a task and defining the boundaries, context, and review points that keep their output reliable \u00e2\u0080\u00a2 Java 21 and Spring Boot 3.x microservice development \u00e2\u0080\u00a2 Frontend development with TypeScript and a modern component framework, including integrating a UI with REST APIs and authenticated sessions \u00e2\u0080\u00a2 PostgreSQL, including schema design, indexing, and versioned migrations \u00e2\u0080\u00a2 GCP serverless services: Cloud Run, Pub/Sub, Cloud Tasks, Cloud Workflows, Cloud Scheduler \u00e2\u0080\u00a2 Event-driven architecture and messaging patterns, including idempotency, retries, and dead-letter handling \u00e2\u0080\u00a2 External system integration over REST, SOAP, SFTP, and webhooks \u00e2\u0080\u00a2 API security with OAuth 2.0 / OIDC and JWT \u00e2\u0080\u00a2 Automated testing (JUnit, integration tests, frontend and end-to-end tests) and CI/CD USEFUL QUALIFICATIONS \u00e2\u0080\u00a2 Building or integrating LLM-powered features into production applications \u00e2\u0080\u00a2 Workflow engines (Flowable, BPMN) and business rules engines \u00e2\u0080\u00a2 AlloyDB and BigQuery \u00e2\u0080\u00a2 Payment processing integrations \u00e2\u0080\u00a2 Government or regulated environments (FIPS, CJIS, HIPAA) \u00e2\u0080\u00a2 Google Clou",
-    "contact_email": "",
-    "posted_at": "2026-12-02T05:00:59+00:00",
-    "yoe_min": 8,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 92,
-    "matched_skills": [
-      "typescript",
-      "java",
-      "sql",
-      "go",
-      "spring boot",
-      "rest"
-    ],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2026-12-03",
-    "last_seen": "2026-12-05",
-    "open": true
-  },
   "afc35a129fa0": {
     "company": "Goteleport",
     "title": "Staff Site Reliability Engineer - AUS",
@@ -6072,31 +5922,6 @@
     "sponsor_cases": null,
     "sponsor_cert": null,
     "match_score": 0,
-    "matched_skills": [],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2026-12-03",
-    "last_seen": "2026-12-05",
-    "open": true,
-    "contact_email": ""
-  },
-  "f7b54c36f856": {
-    "company": "Beacon Biosignals",
-    "title": "Staff Software Engineer",
-    "location": "Remote - United States",
-    "url": "https://remotelanders.com/remote-jobs/staff-software-engineer-beacon-biosignals-calyoy",
-    "source_url": "https://remotelanders.com/remote-jobs/staff-software-engineer-beacon-biosignals-calyoy",
-    "source": "remotelanders",
-    "description": "",
-    "posted_at": "2026-12-02",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 12,
     "matched_skills": [],
     "age_days": 3,
     "fresh": false,
@@ -6631,7 +6456,7 @@
       "redis",
       "aws"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -6717,7 +6542,7 @@
       "rds",
       "agent"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -6841,7 +6666,7 @@
       "rds",
       "generative ai"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -6872,7 +6697,7 @@
       "rds",
       "generative ai"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -6903,43 +6728,11 @@
       "kubernetes",
       "agent"
     ],
-    "age_days": 1,
-    "fresh": true,
-    "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
-    "open": true
-  },
-  "252d12fe57a4": {
-    "company": "Twilio",
-    "title": "Software Engineer Platform Access L3",
-    "location": "Remote - United States",
-    "url": "https://remotelanders.com/remote-jobs/software-engineer-platform-access-l3-twilio-50v23",
-    "description": "",
-    "contact_email": "",
-    "posted_at": "2026-12-03",
-    "source": "remotelanders",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 35,
-    "sponsor_cert": 91.4,
-    "match_score": 100,
-    "matched_skills": [
-      "python",
-      "go",
-      "rest",
-      "api",
-      "aws",
-      "rds"
-    ],
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
-    "open": true,
-    "source_url": "https://remotelanders.com/remote-jobs/software-engineer-platform-access-l3-twilio-50v23"
+    "open": true
   },
   "a123fba0f39d": {
     "company": "Fivetran",
@@ -6966,7 +6759,7 @@
       "api",
       "postgres"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -6997,7 +6790,7 @@
       "s3",
       "llm"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7027,7 +6820,7 @@
       "rag",
       "agent"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7120,7 +6913,7 @@
       "aws",
       "rds"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7180,7 +6973,7 @@
       "api",
       "agent"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7211,7 +7004,7 @@
       "claude",
       "llm"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7268,7 +7061,7 @@
       "go",
       "rest"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7355,7 +7148,7 @@
       "aws",
       "gcp"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7572,7 +7365,7 @@
       "api",
       "rds"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7693,7 +7486,7 @@
       "go",
       "rag"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7840,7 +7633,7 @@
       "fastapi",
       "rest"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7872,7 +7665,7 @@
       "rest",
       "api"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7965,7 +7758,7 @@
       "api",
       "postgres"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -7994,7 +7787,7 @@
       "mysql",
       "ci/cd"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -8146,8 +7939,8 @@
       "llm",
       "rag"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
     "open": true
@@ -8175,8 +7968,8 @@
       "rds",
       "agent"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
     "open": true
@@ -8206,8 +7999,8 @@
       "llm",
       "rag"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
     "open": true
@@ -8842,56 +8635,6 @@
     "open": true,
     "contact_email": ""
   },
-  "b2c7ec3cede5": {
-    "company": "Twilio",
-    "title": "Software Engineer, Platform Access (L2)",
-    "location": "Remote - United States",
-    "url": "https://remotelanders.com/remote-jobs/software-engineer-platform-access-l2-twilio-1xagch",
-    "source_url": "https://remotelanders.com/remote-jobs/software-engineer-platform-access-l2-twilio-1xagch",
-    "source": "remotelanders",
-    "description": "",
-    "posted_at": "2026-12-03",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 35,
-    "sponsor_cert": 91.4,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 2,
-    "fresh": true,
-    "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
-    "open": true,
-    "contact_email": ""
-  },
-  "2c3737b5930b": {
-    "company": "Twilio",
-    "title": "Software Engineer (L2) Messaging Channels Team",
-    "location": "Remote - United States",
-    "url": "https://remotelanders.com/remote-jobs/software-engineer-l2-messaging-channels-team-twilio-1y9nsv",
-    "source_url": "https://remotelanders.com/remote-jobs/software-engineer-l2-messaging-channels-team-twilio-1y9nsv",
-    "source": "remotelanders",
-    "description": "",
-    "posted_at": "2026-12-03",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 35,
-    "sponsor_cert": 91.4,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 2,
-    "fresh": true,
-    "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
-    "open": true,
-    "contact_email": ""
-  },
   "07c4ab776eb6": {
     "company": "Coalfire",
     "title": "Senior Security Detection Engineer",
@@ -8967,31 +8710,6 @@
     "open": true,
     "contact_email": ""
   },
-  "edb92960040d": {
-    "company": "AECOM",
-    "title": "Staff Software Engineer",
-    "location": "Remote - United States",
-    "url": "https://remotelanders.com/remote-jobs/staff-software-engineer-aecom-xq8fve",
-    "source_url": "https://remotelanders.com/remote-jobs/staff-software-engineer-aecom-xq8fve",
-    "source": "remotelanders",
-    "description": "",
-    "posted_at": "2026-12-03",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 39,
-    "sponsor_cert": 100.0,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 2,
-    "fresh": true,
-    "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
-    "open": true,
-    "contact_email": ""
-  },
   "aa394e9c487a": {
     "company": "Goldstone Partners, Inc.",
     "title": "Cloud Network Engineer",
@@ -9041,7 +8759,7 @@
       "kubernetes",
       "rag"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9051,10 +8769,10 @@
     "company": "Affirm",
     "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
     "location": "Remote Poland  +1 more",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8218344003",
-    "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p>Site Reliability Engineering at Affirm is a small, yet crucial, team that helps our Engineering partners to \u201cOperate What They Own\u201d with excellence to protect their customers\u2019 experience. SRE accomplishes this through defining frameworks and best practices for operating applications, building tooling, and providing training and consulting. Some of the many SRE responsibilities are:</p> <ul> <li>Providing data and visibility to teams and leadership on application performance</li> <li>Guiding the development of SLOs</li> <li>Driving the Incident Management and Analysis process</li> <li>Steering the implementation of Change Management and Deployment practices</li> <li>Engaging in service and architectural conversations</li> <li>Recommending observability and alerting configurations</li> </ul> <p>The SRE team benefits from experience across many domains including:</p> <ul> <li>infrastructure, platform, and distributed systems</li> <li>capacity management, load and chaos testing</li> <li>automation, observability, and configuration management</li> <li>development and product experience</li> </ul> <p>The SRE team is seeking motivated software and systems engineers with the experience to build, iterate on, and expand incident lifecycle, reliability, and resilience practices throughout Affirms Engineering organization and beyond.</p> <p><br><strong>What You'll Do:</strong></p> <ul> <li>You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery.</li> <li>You will support your peers and stakeholders in the product development lifecycle by collaborating with infrastructure, product management, developer experience &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.</li> <li>You will proactively identify technical solutions and operational processes that strengthen incident readiness, response, and post-incident analysis.</li> <li>You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts.</li> <li>You will foster a culture of quality and ownership on your team by setting or improving code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.</li> <li>You will help develop talent on your team by providing feedback and guidance, and leading by example.</li> <li>On-Call Rotation - There would be an on-call rotation for this role as a requirement.</li> </ul> <p><br><strong>What We Look For",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8218346003",
+    "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><p>Site Reliability Engineering at Affirm is a small, yet crucial, team that helps our Engineering partners to \u201cOperate What They Own\u201d with excellence to protect their customers\u2019 experience. SRE accomplishes this through defining frameworks and best practices for operating applications, building tooling, and providing training and consulting. Some of the many SRE responsibilities are:</p> <ul> <li>Providing data and visibility to teams and leadership on application performance</li> <li>Guiding the development of SLOs</li> <li>Driving the Incident Management and Analysis process</li> <li>Steering the implementation of Change Management and Deployment practices</li> <li>Engaging in service and architectural conversations</li> <li>Recommending observability and alerting configurations</li> </ul> <p>The SRE team benefits from experience across many domains including:</p> <ul> <li>infrastructure, platform, and distributed systems</li> <li>capacity management, load and chaos testing</li> <li>automation, observability, and configuration management</li> <li>development and product experience</li> </ul> <p>The SRE team is seeking motivated software and systems engineers with the experience to build, iterate on, and expand incident lifecycle, reliability, and resilience practices throughout Affirms Engineering organization and beyond.</p> <p><br><strong>What You'll Do:</strong></p> <ul> <li>You will be responsible for owning and delivering quarterly goals for your team, leading engineers on your team through ambiguity to solve open-ended problems, and ensuring that everyone is supported throughout delivery.</li> <li>You will support your peers and stakeholders in the product development lifecycle by collaborating with infrastructure, product management, developer experience &amp; analytics by participating in ideation, articulating technical constraints, and partnering on decisions that properly consider risks and trade-offs.</li> <li>You will proactively identify technical solutions and operational processes that strengthen incident readiness, response, and post-incident analysis.</li> <li>You will support the operations and availability of your team\u2019s artifacts by creating and monitoring metrics, escalating when needed, and supporting \u201ckeep the lights on\u201d &amp; on-call efforts.</li> <li>You will foster a culture of quality and ownership on your team by setting or improving code review and design standards for your team, and advocating for them beyond your team through your writing and tech talks.</li> <li>You will help develop talent on your team by providing feedback and guidance, and leading by example.</li> </ul> <p><br><strong>What We Look For:</strong></p> <ul> <li>You have 4+ years of experience designing, developing and launching bac",
     "contact_email": "",
-    "posted_at": "2026-12-04T07:44:43-05:00",
+    "posted_at": "2026-12-04T07:44:45-05:00",
     "source": "greenhouse",
     "yoe_min": 4,
     "yoe_max": null,
@@ -9072,7 +8790,7 @@
       "mysql",
       "aws"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9103,7 +8821,7 @@
       "mysql",
       "aws"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9134,7 +8852,7 @@
       "java",
       "go"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9165,7 +8883,7 @@
       "java",
       "go"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9196,7 +8914,7 @@
       "postgres",
       "supabase"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9310,7 +9028,7 @@
       "rds",
       "ci/cd"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9341,7 +9059,7 @@
       "mongodb",
       "aws"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9401,7 +9119,7 @@
       "kubernetes",
       "ci/cd"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9555,7 +9273,7 @@
       "api",
       "aws"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9578,33 +9296,6 @@
     "sponsor_cert": null,
     "match_score": 20,
     "matched_skills": [
-      "go"
-    ],
-    "age_days": 0,
-    "fresh": true,
-    "first_seen": "2026-12-04",
-    "last_seen": "2026-12-05",
-    "open": true,
-    "contact_email": ""
-  },
-  "99e39a29307b": {
-    "company": "BestEx Research",
-    "title": "Senior Software Engineer C++ | Low Latency Trading Systems-P",
-    "location": "Bengaluru, Karnataka, In",
-    "url": "https://jobs.workable.com/view/pdqXyH5f7RUPndz7J23ABJ/senior-software-engineer-c%2B%2B-%7C-low-latency-trading-systems-p-in-bengaluru-at-bestex-research",
-    "description": "On-site Full time Bengaluru, Karnataka, India About BestEx Research: BestEx Research is a financial technology and research firm specializing in building sophisticated execution algorithms and transaction cost modeling tools servicing multiple asset classes. The firm provides high-performance algorithmic execution services to hedge funds, CTAs, asset managers, and banks through a traditional electronic broker and in a broker-neutral Software as a Service (SaaS) model. Its cloud-based platform, Algo Management System (AMS), is the first end-to-end algorithmic trading solution for equities and futures that delivers an entire ecosystem around execution algorithms, including transaction cost analysis (TCA), an algorithm customization tool called Strategy Studio, a trading dashboard, and pre-trade analytics in a single platform. The platform is currently live for U.S., Europe, and Canadian equities and global futures trading. BestEx Research is disrupting a $100 billion industry by challenging the status quo of stale, black-box solutions from banks and offering next-generation execution algorithms that combine performance improvement with transparency and customization. BestEx Research uses leading-edge technology to support its low-latency, highly scalable research and trading systems, with its backend in C++, research libraries in C++/Python and R, and web-based technologies for delivering its front-end platforms. BestEx Research\u2019s mission is to become the leader in automation and measurement of execution across asset classes globally and significantly reduce transaction costs for our clients. Why Join Us? BestEx Research\u2019s Bangalore office is not an \u201coffshore center.\u201d It\u2019s a core engineering and research hub\u2014working on the exact same problems and projects as our U.S. team. You\u2019ll be part of the global brain trust, solving some of the hardest problems in trading, systems, and data science. What You\u2019ll Love: Zero bureaucracy, zero silos\u2014engineers directly collaborate with traders, researchers, and the management team. Direct ownership of subsystems. Daily opportunity to learn from pioneers in HFT, low-latency systems, and algo trading. A high-trust environment, where performance speaks louder than hierarchy.. Competitive compensation in India, including equity and cash bonuses. Ability to transition between various teams and projects, whether related to trading systems, algorithmic trading or system tooling 5-week structured training program: Market microstructure and trading mechanics Algorithmic execution and strategy design Exchange simulators and performance testing Market data systems and real-time analytics Hands-on exercises using production research data Continuous professional development, with refresher courses, advanced sessions, and on-demand training tailored to your growth. Global exposure: Opportunities to collaborate with, visit, or relocate to our U.S., Singapore, or London offices, based on performance and business needs. Your Role:",
-    "posted_at": "2026-12-04",
-    "source": "workable",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 28,
-    "matched_skills": [
-      "python",
       "go"
     ],
     "age_days": 1,
@@ -9698,7 +9389,7 @@
       "api",
       "rds"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9730,7 +9421,7 @@
       "rds",
       "llm"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9792,7 +9483,7 @@
       "gcp",
       "rag"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -9854,7 +9545,7 @@
       "mysql",
       "aws"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -10095,7 +9786,7 @@
       "ci/cd",
       "rag"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -10126,7 +9817,7 @@
       "api",
       "claude"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -10219,7 +9910,7 @@
       "kubernetes",
       "llm"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -10403,7 +10094,7 @@
       "api",
       "aws"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -10434,7 +10125,7 @@
       "api",
       "aws"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -10464,7 +10155,7 @@
       "kubernetes",
       "ci/cd"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-05",
@@ -10588,7 +10279,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "8a4b5e517f6e": {
     "company": "Bosch",
@@ -10614,7 +10306,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "f06faa146d4f": {
     "company": "Parachute Health",
@@ -10675,7 +10368,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "a72e0094553c": {
     "company": "Expedia Group",
@@ -10705,7 +10399,8 @@
     "fresh": false,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "797660baa9e1": {
     "company": "Syneos Health",
@@ -10728,7 +10423,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "a16bbbe62951": {
     "company": "Syneos Health",
@@ -10758,7 +10454,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "843ddae52935": {
     "company": "Expedia Group",
@@ -10788,7 +10485,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "1ef82de4c188": {
     "company": "Docker",
@@ -10938,7 +10636,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "8aabf2b346c6": {
     "company": "Rain Technologies",
@@ -10962,7 +10661,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "1923bc23e2c0": {
     "company": "Signalfire",
@@ -10986,7 +10686,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "3f1a70afb657": {
     "company": "Signalfire",
@@ -11010,7 +10711,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "5d04306e5e0d": {
     "company": "Signalfire",
@@ -11034,7 +10736,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "1a3899cd94da": {
     "company": "Signalfire",
@@ -11058,7 +10761,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "55aa0ab7e3a5": {
     "company": "Solace",
@@ -11082,7 +10786,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "24f583de3648": {
     "company": "Cohere Health",
@@ -11106,7 +10811,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "5e28af9499bd": {
     "company": "Niche",
@@ -11130,7 +10836,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "bc7e88a0b826": {
     "company": "Northbeam",
@@ -11154,7 +10861,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "fad29557e474": {
     "company": "Northbeam",
@@ -11181,7 +10889,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "6f341a99ac86": {
     "company": "Northbeam",
@@ -11205,7 +10914,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "af1a4175732f": {
     "company": "Oshi Health",
@@ -11229,7 +10939,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "5ac4044770d4": {
     "company": "PathAI",
@@ -11253,7 +10964,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "6a0ba2ab186c": {
     "company": "PathAI",
@@ -11277,7 +10989,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "ca96b612d621": {
     "company": "Snorkel AI",
@@ -11301,7 +11014,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "94b973532961": {
     "company": "Tines",
@@ -11327,7 +11041,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "42b03cf0b09c": {
     "company": "Wikimedia Foundation",
@@ -11351,7 +11066,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "944c3528e526": {
     "company": "ZoomInfo Technologies LLC",
@@ -11375,7 +11091,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "e52d2ef95893": {
     "company": "Bellese",
@@ -11399,7 +11116,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "ddf6b4d8eecb": {
     "company": "Bellese",
@@ -11423,7 +11141,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "60f354fd2dae": {
     "company": "Cologix",
@@ -11447,7 +11166,8 @@
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "open": true
+    "open": true,
+    "contact_email": ""
   },
   "f16f1f2524a5": {
     "company": "Trilogyfederal",
@@ -11468,6 +11188,245 @@
     "match_score": 0,
     "matched_skills": [],
     "age_days": 0,
+    "fresh": true,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "open": true,
+    "contact_email": ""
+  },
+  "c0e3bac7b55a": {
+    "company": "Motorola",
+    "title": "Senior Salesforce Developer",
+    "location": "Bangalore, India (ZIN114",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/Salesforce-Technical-Lead_R70513",
+    "description": "Senior Salesforce Developer",
+    "posted_at": "2026-12-02",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 26,
+    "sponsor_cert": 92.3,
+    "match_score": 8,
+    "matched_skills": [],
+    "age_days": 3,
+    "fresh": false,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "open": true
+  },
+  "5b6a43ea3871": {
+    "company": "Mastercard",
+    "title": "Senior Software Engineer",
+    "location": "Pune, India",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-274374",
+    "description": "Senior Software Engineer",
+    "posted_at": "2026-12-04",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 137,
+    "sponsor_cert": 98.5,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 1,
+    "fresh": true,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "open": true
+  },
+  "0ed9ac1cbca4": {
+    "company": "Mastercard",
+    "title": "Senior Software Engineer (Database Developer)",
+    "location": "Pune, India",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Software-Engineer--Database-Developer-_R-289596",
+    "description": "Senior Software Engineer (Database Developer)",
+    "posted_at": "2026-12-03",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 137,
+    "sponsor_cert": 98.5,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 2,
+    "fresh": true,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "open": true
+  },
+  "d55ed4edd665": {
+    "company": "Mastercard",
+    "title": "Lead Software Engineer",
+    "location": "Pune, India",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-293570-1",
+    "description": "Lead Software Engineer",
+    "posted_at": "2026-12-03",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 137,
+    "sponsor_cert": 98.5,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 2,
+    "fresh": true,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "open": true
+  },
+  "d583dde49223": {
+    "company": "Mastercard",
+    "title": "Job Title Software Engineer II",
+    "location": "Pune, India",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Job-Title-Software-Engineer-II_R-291718",
+    "description": "Job Title Software Engineer II",
+    "posted_at": "2026-11-30",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 137,
+    "sponsor_cert": 98.5,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 5,
+    "fresh": false,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "open": true
+  },
+  "2b044439f8d5": {
+    "company": "Mastercard",
+    "title": "Data Scientist II, Product Data & Analytics",
+    "location": "Gurgaon, India",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Gurgaon-India/Data-Scientist-II--Product-Data---Analytics_R-292062",
+    "description": "Data Scientist II, Product Data & Analytics",
+    "posted_at": "2026-11-30",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 137,
+    "sponsor_cert": 98.5,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 5,
+    "fresh": false,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "open": true
+  },
+  "eb985bc329e4": {
+    "company": "Mastercard",
+    "title": "Lead Software Engineer (Connex)",
+    "location": "Pune, India",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Lead-Software-Engineer--Connex-_R-295709",
+    "description": "Lead Software Engineer (Connex)",
+    "posted_at": "2026-11-30",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 137,
+    "sponsor_cert": 98.5,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 5,
+    "fresh": false,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "open": true
+  },
+  "a281c39ef570": {
+    "company": "Wolters Kluwer",
+    "title": "Lead Data Engineer (10+ years with MS Fabric, Azure, ADF, Data Platforms only)",
+    "location": "IND - Chennai, Neville T",
+    "url": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/IND---Chennai-Neville-Towers/Lead-Data-Engineer--10--years-with-MS-Fabric--Azure--ADF--Data-Platforms-only-_R0060475",
+    "description": "Lead Data Engineer (10+ years with MS Fabric, Azure, ADF, Data Platforms only)",
+    "posted_at": "2026-11-30",
+    "source": "workday",
+    "yoe_min": 10,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 40,
+    "sponsor_cert": 100.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 5,
+    "fresh": false,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "open": true
+  },
+  "c6638c373675": {
+    "company": "Capital One",
+    "title": "Distinguished Engineer - AI",
+    "location": "Bangalore, In",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Bangalore-In/Distinguished-Engineer---AI_R1006954-1",
+    "description": "Distinguished Engineer - AI",
+    "posted_at": "2026-12-05",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 150,
+    "sponsor_cert": 100.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 0,
+    "fresh": true,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "open": true
+  },
+  "2420ef27514c": {
+    "company": "Nagarro",
+    "title": "Senior Staff Engineer",
+    "location": "Remote - Canada Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
+    "source": "remoteok",
+    "description": "Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleagues. That is where you come in! Job Description Role - Senior Data Quality Analyst \u00e2\u0080\u0093 SQL & Data Profiling Location - Remote, Canada Employment type - Fulltime Job Overview:\u00c2 Key Responsibilities:\u00c2 1. Data Profiling and Analysis\u00c2 Perform detailed data profiling across enterprise datasets using SQL and appropriate analysis tools.\u00c2 Assess data for completeness, validity, accuracy, consistency, timeliness, and uniqueness.\u00c2 Analyze nulls, duplicates, distributions, code values, ranges, outliers, referential relationships, and unexpected patterns.\u00c2 Reconcile data across source systems, master data, enterprise data warehouses, and downstream datasets.\u00c2 Develop repeatable profiling queries and methods that can be reused as data changes or additional datasets are evaluated.\u00c2 2. Data Quality Investigation and Rules\u00c2 Investigate anomalies to determine their scope, source, and potential impact.\u00c2 Distinguish actual data quality issues from valid business scenarios, definition differences, source system issues, and data transformation or integration issues.\u00c2 Quantify findings and provide clear examples and supporting evidence for review by Data Owners, Data Stewards, business SMEs, and technical teams.\u00c2 Trace suspected issues through source data and transformations as needed to help identify root cause.\u00c2 Translate confirmed requirements into measurable data quality rules, including expected values, thresholds, tolerances, and approved exceptions.\u00c2 Develop repeatable SQL-based validation checks and support the transition of appropriate rules into automated monitoring.\u00c2 Retest data following corrections or changes and document results.\u00c2 3. Documentation and Collaboration\u00c2 Document profiling methods, queries, results, quality issues, open questions, decisions, rules, and supporting evidence so the work can be understood and reproduced.\u00c2 Maintain data quality issues and rules using established Data Governance processes and tools.\u00c2 Partner with Data Owners, Data Stewards, and business SMEs to understand expected business behavior and validate findings.\u00c2 Work with Data Engineering and other technical teams to investigate data pipelines, transformations, and integration logic when needed.\u00c2 Communicate findings in clear language for both technical and business audiences.\u00c2 Independently manage assigned profiling and data quality activities in a remote environment while proactively communicating progress, findings, questions, and blockers. Required Qualifications\u00c2 Very good experience in Data Quality, Data Governance, data profiling, or a closely related d",
+    "contact_email": "",
+    "posted_at": "2026-12-04T13:40:04+00:00",
+    "yoe_min": 7,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": null,
+    "sponsors_visa": false,
+    "sponsor_cases": null,
+    "sponsor_cert": null,
+    "match_score": 40,
+    "matched_skills": [
+      "python",
+      "sql",
+      "go",
+      "rds",
+      "data pipeline"
+    ],
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
