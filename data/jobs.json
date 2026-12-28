@@ -26,7 +26,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -58,40 +58,9 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "source_url": "https://remotelanders.com/remote-jobs/gtm-engineer-temporary-lattice-1c24e5"
-  },
-  "7f534acc7880": {
-    "company": "GitLab",
-    "title": "Senior Software Engineer - AI Engineering: Agent Foundations",
-    "location": "Bangalore, India",
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
-    "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><strong>An overview of this role</strong></h2> <p>As a Senior AI Engineer in GitLab's Agent Foundations stage, you'll build the backend systems that let GitLab Duo agents work across the software delivery lifecycle. You'll work mostly in Python or Go, with some Ruby, and use frameworks such as LangGraph. You'll own projects from defining the customer problem with Product Management to shipping and measuring how well agents perform in production.</p> <p>You'll improve the core harness, which runs multi-step agent tasks, so agents can recover when a model or tool fails. You'll also build reusable Flow Registry components so other teams can assemble new agents and flows.</p> <h2><strong>What you\u2019ll do</strong></h2> <ul> <li>Lead projects from proposal to production. Drive the technical design, break the work into iterations, and coordinate with other engineers to deliver the agreed scope on time.</li> <li>Build shared components for tool use, context management, and failure recovery. Test whether agents can still complete multi-step tasks after a model or tool fails.</li> <li>Use evaluations, customer feedback, and production data on usage, success rates, reliability, latency, and cost to decide what to improve next.</li> <li>Collaborate with product managers, user experience specialists, frontend engineers, backend engineers, and AI specialists to agree on the customer problem and ship the smallest change that solves it.</li> <li>Design, build, and review gRPC, GraphQL, and REST interfaces s",
-    "contact_email": "",
-    "posted_at": "2026-12-21T06:16:11-05:00",
-    "source": "greenhouse",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 100,
-    "matched_skills": [
-      "python",
-      "javascript",
-      "java",
-      "go",
-      "rest",
-      "rds"
-    ],
-    "age_days": 6,
-    "fresh": false,
-    "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
-    "open": true
   },
   "9fcffd6c611e": {
     "company": "GitLab",
@@ -121,7 +90,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b25a4656cffe": {
@@ -152,7 +121,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e8d27e1f01db": {
@@ -182,7 +151,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -211,10 +180,10 @@
       "rds",
       "gcp"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "272e12d77088": {
@@ -242,10 +211,10 @@
       "rds",
       "html"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9b82fd62071c": {
@@ -273,10 +242,10 @@
       "rest",
       "mysql"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2be68f13e336": {
@@ -307,7 +276,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "85a8d5d86a56": {
@@ -337,7 +306,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -369,7 +338,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "9bedabc5f92a": {
@@ -400,7 +369,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0a454abe2f4e": {
@@ -431,7 +400,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e04ebc06d6fe": {
@@ -461,7 +430,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "78c9ea5c40d4": {
@@ -492,7 +461,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "bf2d22428969": {
@@ -523,7 +492,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1177ab7f6ed3": {
@@ -554,7 +523,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c77601e9dc16": {
@@ -585,7 +554,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b617d9961969": {
@@ -615,7 +584,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -647,7 +616,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ac2b4383408b": {
@@ -675,7 +644,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3d84d2c8bcfb": {
@@ -706,7 +675,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d19351d57a4d": {
@@ -737,7 +706,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a1ee39be6e50": {
@@ -768,7 +737,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "cd161e335a06": {
@@ -798,7 +767,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "45cfb38e08a7": {
@@ -829,7 +798,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "fa6d86e0ecf6": {
@@ -858,7 +827,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "27fbe19c0e20": {
@@ -887,7 +856,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7e3e43d57cdf": {
@@ -916,7 +885,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5e31f0abfdd1": {
@@ -947,7 +916,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "414684d18078": {
@@ -977,7 +946,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "259f659b0ae7": {
@@ -1008,7 +977,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ce675eb09798": {
@@ -1032,7 +1001,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1057,7 +1026,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1082,7 +1051,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1109,7 +1078,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1134,7 +1103,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1159,7 +1128,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1184,7 +1153,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1209,7 +1178,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1234,7 +1203,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1259,7 +1228,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1284,7 +1253,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1309,7 +1278,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1334,7 +1303,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1359,7 +1328,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1384,7 +1353,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1409,7 +1378,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1434,7 +1403,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1459,7 +1428,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1484,7 +1453,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1511,7 +1480,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1536,7 +1505,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1561,7 +1530,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1586,7 +1555,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1611,7 +1580,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1636,7 +1605,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1661,7 +1630,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1683,10 +1652,10 @@
     "sponsor_cert": 81.8,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "15cb800718bf": {
@@ -1714,10 +1683,10 @@
       "gcp",
       "docker"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e58ff1c51795": {
@@ -1745,10 +1714,10 @@
       "sql",
       "go"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8bfecb32e778": {
@@ -1776,10 +1745,10 @@
       "rest",
       "api"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3c10e38df606": {
@@ -1807,10 +1776,10 @@
       "rds",
       "kubernetes"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e7a03301557b": {
@@ -1837,10 +1806,10 @@
       "aws",
       "ci/cd"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1868,10 +1837,10 @@
       "ci/cd",
       "data pipeline"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -1903,7 +1872,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5f1291c58a35": {
@@ -1933,7 +1902,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "95f374d7c134": {
@@ -1964,7 +1933,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b83cfaa1cf4c": {
@@ -1995,7 +1964,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1b121e7defe4": {
@@ -2025,7 +1994,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "461889028bc6": {
@@ -2056,7 +2025,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c9db324844e4": {
@@ -2087,7 +2056,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "68c3b37ff98c": {
@@ -2114,35 +2083,8 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
-  },
-  "cc19349d8f30": {
-    "company": "Bosch",
-    "title": "Senior EMC Design Engineer - COB",
-    "location": "coimbatore, India",
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168498503",
-    "description": "Senior EMC Design Engineer - COB",
-    "posted_at": "2026-12-22T11:10:39.498Z",
-    "source": "smartrecruiters",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 24,
-    "matched_skills": [
-      "rds",
-      "system design"
-    ],
-    "age_days": 5,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
-    "open": true,
-    "contact_email": ""
   },
   "4b39716056ec": {
     "company": "Dun & Bradstreet",
@@ -2167,10 +2109,10 @@
       "rds",
       "bigquery"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2da5a3e59f53": {
@@ -2201,7 +2143,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "dc50b69ceae0": {
@@ -2227,7 +2169,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -2259,7 +2201,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e009c1b826a3": {
@@ -2290,7 +2232,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "01ae5ee3c5f7": {
@@ -2321,7 +2263,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "186535ee0149": {
@@ -2352,7 +2294,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "83ff4915c77d": {
@@ -2382,7 +2324,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "30e296e743b9": {
@@ -2414,7 +2356,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "65e5af822608": {
@@ -2445,7 +2387,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2da104e5777c": {
@@ -2476,7 +2418,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "21f452fec8a8": {
@@ -2507,7 +2449,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3f657a7db713": {
@@ -2538,7 +2480,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f84056b9fd9a": {
@@ -2567,7 +2509,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5081dd9dab7d": {
@@ -2594,7 +2536,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -2619,7 +2561,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -2644,7 +2586,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -2669,7 +2611,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -2701,39 +2643,8 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
-  },
-  "0c4123708e92": {
-    "company": "Salesforce",
-    "title": "Software Engineering SMTS-SDET",
-    "location": "India - Bangalore",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Software-Engineering-SMTS-SDET_JR372520",
-    "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Software Engineering Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn\u2019t a buzzword \u2014 it\u2019s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all. Ready to level-up your career at the company leading workforce transformation in the agentic era? You\u2019re in the right place! Agentforce is the future of AI, and you are the future of Salesforce. Job Description Service Cloud is a Salesforce platform for customer service and support management. The Service Cloud team builds technology to automate service processes, streamline workflows and store and intelligently mine knowledge articles with AI to support customers solve problems. The platform supports interaction with AI-powered chatbots to get accurate automated answers quickly. Service Cloud Voice is a recent innovation on the Service Cloud platform that unifies phone, digital channels and CRM data in real-time in one centralized console. Describe the Team The Q3 Engineering team is a strong accomplished organization of quality experts that strongly believes in Quality and Innovation. We are passionate about Quality, tooling and engineering efficiency. We believe in being a trusted advisor to our engineering teams. We\u2019re hiring at both Bangalore & Hyderabad locations and looking for multiple Q3 engineers (MTS, SMTS, LMTS) to come and help us build the next generation of products. This is a great opportunity to work with some of the finest Q3s in Salesforce who have not only excelled in their role but have also developed tools like Bento, Q3Bot, ScratchBot, Taleggio, Anomaly Detection and many more that are used across Salesforce. As a Q3 engineer you will influence the design and drive our #1 value Trust across teams. You will need to have hands-on programing experience (Java, JS preferable) and knowledge on producing a good, concrete test plan/specification document. Required Skills and Experience Candidates having a minimum of 7+ years of relevant technical experience. Strong knowledge of system architecture, operating systems, databases and coding languages (preferably Java/J2EE, JavaScript) The ability to work independently, as part of a team and within multiple teams. The ability of defining the right quality assurance process for the organization Experience with testing methodologies and automation technologies. Define and influence a quality culture that enables both rapid transformation of ideas to requirements to products, and diligent and deliberate compliance to internal quality management system requirements in desi",
-    "posted_at": "2026-12-23",
-    "source": "workday",
-    "yoe_min": 7,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 442,
-    "sponsor_cert": 85.3,
-    "match_score": 76,
-    "matched_skills": [
-      "javascript",
-      "java",
-      "go",
-      "api",
-      "rag",
-      "agent"
-    ],
-    "age_days": 5,
-    "fresh": false,
-    "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
-    "open": true,
-    "contact_email": ""
   },
   "ca11481a16be": {
     "company": "New Era Technology",
@@ -2760,10 +2671,10 @@
       "aws",
       "rds"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e8fb6c99bdef": {
@@ -2790,10 +2701,10 @@
       "go",
       "rest"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -2821,24 +2732,24 @@
       "aws",
       "rds"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
   "48a768b7ce65": {
     "company": "CrowdStrike",
     "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
-    "location": "Remote - US Only  +1 more",
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote-TX/Sr-Data-Scientist-II--Applied-AI-ML--Remote-_R31403-1",
+    "location": "Remote - US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
     "source_url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
-    "source": "workday",
-    "description": "Sr. Data Scientist II, Applied AI/ML (Remote)",
-    "contact_email": "",
-    "posted_at": "2026-12-22",
-    "yoe_min": null,
+    "source": "remoteok",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u00e2\u0080\u0099t changed \u00e2\u0080\u0094 we\u00e2\u0080\u0099re here to stop breaches, and we\u00e2\u0080\u0099ve redefined modern security with the world\u00e2\u0080\u0099s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We\u00e2\u0080\u0099re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: CrowdStrike is seeking a Sr. Data Scientist to join our team building the next generation of AI/ML technologies. You will work closely with other scientists, software engineers and product managers to provide technical leadership and strategic direction, while driving hands-on-keyboard innovation in our AI capabilities. You will help shape the technical vision, collaborate with team members, and create impactful LLM-driven applications. This is a unique opportunity to lead groundbreaking developments in AI safety, AI red-teaming, and applied AI deployments that will revolutionize how we interact with AI systems safely. This opportunity is ideal for someone who likes to apply cutting-edge technologies to live cyber-relevant problem sets. What You\u00e2\u0080\u0099ll Do: Work alongside teammates to develop clever, innovative, and efficient solutions to problems in AI safety and cyber detection. Co-develop strategies and implementations for end-to-end research and development: data sourcing, data labeling, advanced modeling, evaluation/benchmarking, and product-ready engineering collaboration. Interoperate with product and engineering teams to ensure that you are designing and building the right solutions: fit-for-purpose, efficient, computable, and maintainable. Intelligently managed trade-offs between accuracy, efficiency, and operational costs of fielded AI/ML models. Make strategic decisions about model architectures, training approaches, and deployment strategies Lead and architect the research strategy for new agents/models, setting the technical direction for the team Drive innovation in LLM-related research and applications in close collaboration with security experts",
+    "contact_email": "recruiting@crowdstrike.com",
+    "posted_at": "2026-12-22T04:00:09+00:00",
+    "yoe_min": 7,
     "yoe_max": null,
     "opt_friendly": true,
     "sponsor_tier": "medium",
@@ -2857,7 +2768,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "3108664d5e82": {
@@ -2889,7 +2800,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "16286c336307": {
@@ -2913,7 +2824,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -2938,7 +2849,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -2963,7 +2874,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -2988,7 +2899,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3013,7 +2924,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3038,7 +2949,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3063,7 +2974,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3088,7 +2999,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3115,7 +3026,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3140,7 +3051,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3165,7 +3076,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3190,7 +3101,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3215,7 +3126,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3240,7 +3151,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3265,7 +3176,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3290,7 +3201,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3315,7 +3226,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3340,7 +3251,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3365,7 +3276,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3390,7 +3301,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3417,7 +3328,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3444,7 +3355,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3471,7 +3382,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3498,7 +3409,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3525,7 +3436,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3552,7 +3463,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3579,7 +3490,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3604,7 +3515,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3629,7 +3540,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3654,7 +3565,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3679,7 +3590,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3704,7 +3615,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3729,7 +3640,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3754,7 +3665,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3779,7 +3690,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3804,7 +3715,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3829,7 +3740,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3854,7 +3765,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3879,7 +3790,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3904,7 +3815,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -3936,7 +3847,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "6e0cb1da6aa1": {
@@ -3966,7 +3877,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a1aa275c9978": {
@@ -3997,7 +3908,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2eb196b6faf7": {
@@ -4023,7 +3934,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -4055,7 +3966,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a9fd55320736": {
@@ -4086,7 +3997,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d568049df74f": {
@@ -4117,7 +4028,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0d3bd39923ef": {
@@ -4148,7 +4059,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5ee5662ec6b5": {
@@ -4179,7 +4090,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2199323455ad": {
@@ -4210,7 +4121,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7bc2564eadb7": {
@@ -4241,7 +4152,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1636239d5f03": {
@@ -4272,7 +4183,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "74fac2709c07": {
@@ -4303,7 +4214,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c0ac8ad57abd": {
@@ -4334,7 +4245,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b2dce1707644": {
@@ -4365,7 +4276,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "424be60388f7": {
@@ -4396,7 +4307,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f32f4e31e993": {
@@ -4427,7 +4338,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "791e3ed86224": {
@@ -4458,7 +4369,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d1375dfce4f7": {
@@ -4489,7 +4400,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1169f640b958": {
@@ -4521,7 +4432,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "b492e805ffba": {
@@ -4549,10 +4460,10 @@
       "llm",
       "mcp"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "2a5bd374f01e": {
@@ -4580,10 +4491,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "8b788121889a": {
@@ -4614,7 +4525,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "32b725f8dbc5": {
@@ -4643,10 +4554,10 @@
       "aws",
       "rds"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "7fc73fa80421": {
@@ -4675,10 +4586,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "49196ef69940": {
@@ -4707,10 +4618,10 @@
       "api",
       "aws"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ffd5abd2cc6c": {
@@ -4742,7 +4653,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f7bc67baaada": {
@@ -4766,7 +4677,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -4791,7 +4702,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -4816,7 +4727,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -4841,7 +4752,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -4866,7 +4777,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -4891,7 +4802,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -4916,7 +4827,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -4941,7 +4852,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -4966,7 +4877,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -4991,7 +4902,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5016,7 +4927,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5041,7 +4952,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5066,7 +4977,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5091,7 +5002,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5116,7 +5027,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5141,7 +5052,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5166,7 +5077,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5191,7 +5102,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5216,7 +5127,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5241,7 +5152,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5266,7 +5177,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5291,7 +5202,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5316,7 +5227,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5341,7 +5252,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5366,7 +5277,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5391,7 +5302,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5413,10 +5324,10 @@
     "sponsor_cert": null,
     "match_score": 0,
     "matched_skills": [],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5441,7 +5352,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5463,10 +5374,10 @@
     "sponsor_cert": null,
     "match_score": 0,
     "matched_skills": [],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5488,10 +5399,10 @@
     "sponsor_cert": null,
     "match_score": 0,
     "matched_skills": [],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5516,7 +5427,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5541,7 +5452,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5566,7 +5477,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5591,7 +5502,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5616,7 +5527,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5643,7 +5554,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5668,7 +5579,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5693,7 +5604,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5718,7 +5629,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5745,7 +5656,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5777,7 +5688,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "1076a160159d": {
@@ -5803,10 +5714,10 @@
       "api",
       "rds"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f55d0cd119b8": {
@@ -5834,10 +5745,10 @@
       "rest",
       "api"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "557928dda5ed": {
@@ -5865,10 +5776,10 @@
       "s3",
       "kubernetes"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0484e39e63d9": {
@@ -5896,10 +5807,10 @@
       "rest",
       "api"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "d1b97f628362": {
@@ -5929,7 +5840,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5957,10 +5868,10 @@
       "java",
       "sql"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -5988,10 +5899,10 @@
       "ci/cd",
       "rag"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "976d3f2e0ed1": {
@@ -6020,10 +5931,10 @@
       "rds",
       "gcp"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "ff90ae201893": {
@@ -6054,7 +5965,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "692f9f669c5e": {
@@ -6083,7 +5994,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f1cbea608203": {
@@ -6114,7 +6025,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c0677b45d847": {
@@ -6145,7 +6056,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "a37f014b16af": {
@@ -6169,7 +6080,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6194,7 +6105,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6219,7 +6130,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6244,7 +6155,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6269,7 +6180,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6294,7 +6205,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6319,7 +6230,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6344,7 +6255,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6369,7 +6280,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6394,7 +6305,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6419,7 +6330,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6444,7 +6355,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6469,7 +6380,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6502,7 +6413,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f23858413623": {
@@ -6522,10 +6433,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6555,10 +6466,10 @@
       "aws",
       "rds"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "429117065c4a": {
@@ -6589,7 +6500,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0c32eeb40d48": {
@@ -6613,7 +6524,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6638,7 +6549,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6665,7 +6576,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6690,7 +6601,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6715,7 +6626,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6740,7 +6651,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6765,7 +6676,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6790,7 +6701,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6815,7 +6726,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6840,7 +6751,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6865,7 +6776,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6890,7 +6801,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6915,7 +6826,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6940,7 +6851,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6967,7 +6878,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -6992,7 +6903,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7020,7 +6931,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7045,7 +6956,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7070,7 +6981,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7095,7 +7006,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7120,7 +7031,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7145,7 +7056,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7174,10 +7085,10 @@
       "rds",
       "kubernetes"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "f5d10d3a4436": {
@@ -7208,7 +7119,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "e7f77d431a91": {
@@ -7217,7 +7128,7 @@
     "location": "UK Remote & Travel",
     "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/UK-Remote--Travel/Senior-Cloud-Infrastructure-Engineer_R8813",
     "description": "Senior Cloud Infrastructure Engineer",
-    "posted_at": "2026-12-22",
+    "posted_at": "2026-12-21",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -7228,10 +7139,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7241,7 +7152,7 @@
     "location": "USA Remote & Travel",
     "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Remote--Travel/Staff-Implementation-Engineer_R8816",
     "description": "Staff Implementation Engineer",
-    "posted_at": "2026-12-22",
+    "posted_at": "2026-12-21",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -7252,10 +7163,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7288,7 +7199,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "0b0347ef39b4": {
@@ -7319,7 +7230,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "4df82893c219": {
@@ -7351,7 +7262,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "5e52e4071463": {
@@ -7375,7 +7286,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7400,7 +7311,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7425,7 +7336,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7450,7 +7361,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7475,7 +7386,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7500,7 +7411,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7525,7 +7436,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7550,7 +7461,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7575,7 +7486,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7600,7 +7511,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7627,7 +7538,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7652,7 +7563,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7677,7 +7588,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7702,7 +7613,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7727,7 +7638,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7754,7 +7665,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7779,7 +7690,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7804,7 +7715,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true,
     "contact_email": ""
   },
@@ -7836,7 +7747,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "88e5ffe5b905": {
@@ -7864,10 +7775,10 @@
       "s3",
       "rag"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "c9ddf59c59d8": {
@@ -7898,7 +7809,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "4fb173a14894": {
@@ -7926,10 +7837,10 @@
       "aws",
       "ci/cd"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "318542b1bc7e": {
@@ -7938,7 +7849,7 @@
     "location": "India - Bengaluru",
     "url": "https://microchiphr.wd5.myworkdayjobs.com/en-US/external/job/India---Bengaluru/Engineer-II-Software-Development_R4560-26-6",
     "description": "Engineer II-Software Development",
-    "posted_at": "2026-12-25",
+    "posted_at": "2026-12-24",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -7949,11 +7860,12 @@
     "sponsor_cert": 66.7,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "d2ea2965a8d3": {
     "company": "Johnson & Johnson",
@@ -7961,7 +7873,7 @@
     "location": "Hyderabad, Andhra Prades",
     "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Hyderabad-Andhra-Pradesh-India/Senior-Manager--Forward-Deployed-Engineer--Platform-Engineering_R-097879",
     "description": "Senior Manager, Forward Deployed Engineer, Platform Engineering.",
-    "posted_at": "2026-12-24",
+    "posted_at": "2026-12-23",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -7972,11 +7884,12 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "1ddadfa7d2c5": {
     "company": "Johnson & Johnson",
@@ -7984,7 +7897,7 @@
     "location": "Hyderabad, Andhra Prades",
     "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Hyderabad-Andhra-Pradesh-India/Manager--Forward-Deployed-Engineer--Data---Intelligence_R-116838",
     "description": "Manager, Forward Deployed Engineer, Data & Intelligence",
-    "posted_at": "2026-12-23",
+    "posted_at": "2026-12-22",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -7995,34 +7908,12 @@
     "sponsor_cert": 100.0,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "d99c9f2a716a": {
-    "company": "Humana",
-    "title": "Lead AI Engineer - NBA",
-    "location": "Remote Nationwide",
-    "url": "https://humana.wd5.myworkdayjobs.com/en-US/humana_external_career_site/job/Remote-Nationwide/Lead-AI-Engineer---NBA_R-435106",
-    "description": "Lead AI Engineer - NBA",
-    "posted_at": "2026-12-25",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 80,
-    "sponsor_cert": 97.5,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "6edd06bd1d49": {
     "company": "Humana",
@@ -8030,7 +7921,7 @@
     "location": "Remote Nationwide",
     "url": "https://humana.wd5.myworkdayjobs.com/en-US/humana_external_career_site/job/Remote-Nationwide/Senior-Full-Stack-Engineer---NBA_R-426819",
     "description": "Senior Full Stack Engineer - NBA",
-    "posted_at": "2026-12-25",
+    "posted_at": "2026-12-24",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -8041,106 +7932,12 @@
     "sponsor_cert": 97.5,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "3746b5e957ef": {
-    "company": "Thomson Reuters",
-    "title": "Automation and AI Developer",
-    "location": "India Bengaluru Karnatak",
-    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/India-Bengaluru-Karnataka/Automation-and-AI-Developer_JREQ199610",
-    "description": "Automation and AI Developer",
-    "posted_at": "2026-12-25",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 10,
-    "sponsor_cert": 100.0,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "c81fb0b404ba": {
-    "company": "Thomson Reuters",
-    "title": "Associate Lead Software Engineer",
-    "location": "India Hyderabad Telangan",
-    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/India-Hyderabad-Telangana/Associate-Lead-Software-Engineer_JREQ206424",
-    "description": "Associate Lead Software Engineer",
-    "posted_at": "2026-12-24",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 10,
-    "sponsor_cert": 100.0,
-    "match_score": 20,
-    "matched_skills": [],
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "9e31895b7f6f": {
-    "company": "Crowdstrike",
-    "title": "Sr. Principal Engineer, Agentic AI Platform (Remote)",
-    "location": "USA, Remote NY",
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote-NY/Sr-Principal-Engineer--Agentic-AI-Platform--Remote-_R31448",
-    "description": "Sr. Principal Engineer, Agentic AI Platform (Remote)",
-    "posted_at": "2026-12-25",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 40,
-    "sponsor_cert": 62.5,
-    "match_score": 36,
-    "matched_skills": [
-      "agent",
-      "agentic"
-    ],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
-  },
-  "3ece91732e66": {
-    "company": "U.S. Bank",
-    "title": "Software Engineering Manager",
-    "location": "Chennai, India",
-    "url": "https://usbank.wd1.myworkdayjobs.com/en-US/US_Bank_Careers/job/Chennai-India/Software-Engineering-Manager_2026-0036663-1",
-    "description": "Software Engineering Manager",
-    "posted_at": "2026-12-25",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 59,
-    "sponsor_cert": 98.3,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 3,
-    "fresh": false,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "ed6351b52bfa": {
     "company": "LangChain",
@@ -8170,7 +7967,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "open": true
   },
   "15648fe8c085": {
@@ -8194,8 +7991,9 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "671a96e89bd3": {
     "company": "Clera",
@@ -8218,8 +8016,9 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "3ed1cb386199": {
     "company": "Livekit",
@@ -8242,8 +8041,9 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "59740171856f": {
     "company": "Livekit",
@@ -8266,8 +8066,9 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "36c93f335312": {
     "company": "Affirm",
@@ -8290,8 +8091,9 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "45c1de90fb76": {
     "company": "Twilio",
@@ -8317,8 +8119,9 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "891a3b337fc8": {
     "company": "Twilio",
@@ -8344,8 +8147,9 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "4679a0667e83": {
     "company": "PSI CRO",
@@ -8368,8 +8172,9 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "open": true
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
   },
   "9189ca0f565c": {
     "company": "RR Donnelley",
@@ -8392,7 +8197,154 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
+    "open": true,
+    "contact_email": ""
+  },
+  "abd48771a1e3": {
+    "company": "UiPath",
+    "title": "Senior Software Engineer ",
+    "location": "Bangalore",
+    "url": "https://jobs.ashbyhq.com/uipath/d92b3650-7d2b-44f2-927e-e288499ae95b",
+    "description": "LIFE AT UIPATH The people at UiPath believe in the transformative power of automation to change how the world works. We\u2019re committed to creating category-leading enterprise software that unleashes that power. To make that happen, we need people who are curious, self-propelled, generous, and genuine. People who love being part of a fast-moving, fast-thinking growth company. And people who care\u2014about each other, about UiPath, and about our larger purpose. Could that be you? ABOUT THE ROLE Join the Vertical Solutions team and build UiPath's most ambitious product - an AI agentic orchestration platform that's been recognized as our Invention of the Year for two consecutive years. As a Senior Software Engineer, you'll be at the forefront of our Act 2 strategy, building the infrastructure that allows enterprises to seamlessly orchestrate AI agents, robots, and human-in-the-loop workflows to achieve critical business outcomes. You'll be working with Lax and the Maestro backend team to build the core orchestration engine that powers enterprise AI automation. This is a high-visibility, high-impact role on UiPath's biggest strategic bet. What You'll Do - Build and Scale: Design, develop, and maintain full stack for Vertical Solutions products leveraging AI Coding Assistants. - Hands-On Development: Write production-quality code daily, leveraging AI tools (Claude, GitHub Copilot, etc.) to enhance your development workflow - Prototype and Ship: Take ideas from Prototype to validate with real customers and turn the ones that prove value into production systems. - Measure what matters: Design evaluations, measure quality against real customer data, and understand when metrics mislead. Our systems are often non-deterministic. Responsible shipping means measuring honestly, not chasing vanity numbers. - Customer-Centric Engineering: Deeply understand who will use the features you build and why they need them, translating customer needs into elegant technical solutions - Ensure Reliability: Contribute to building highly scalable, reliable distributed systems that enterprises depend on. What We're Looking For: - Builder mindset \u2014 you enjoy turning ideas into working systems and taking ownership from Concept through, Customer impact and Production - Strong full stack knowledge including frontend systems like React and backend systems -Python and/or C# \u2014 most Vertical Solutions product development is Python (agents, APIs, ETL), while core platform work includes C#, frontend in React. Willingness to work across both is important. - Experience building production AI systems \u2014 LLMs, tool-calling, multi-agent architectures, orchestration frameworks (LangGraph, LangChain, or equivalent), structured outputs, orchestration, and evaluation of model behavior in real-world workflows - Distributed systems experience \u2014 designing resilient systems with idempotency, replay ability, state management, and long-running jobs - Strong analytical thinking \u2014 able to reason quantitatively",
+    "contact_email": "",
+    "posted_at": "2026-12-28T08:09:23.176+00:00",
+    "source": "ashby",
+    "yoe_min": 7,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": null,
+    "sponsors_visa": false,
+    "sponsor_cases": null,
+    "sponsor_cert": null,
+    "match_score": 92,
+    "matched_skills": [
+      "python",
+      "javascript",
+      "typescript",
+      "react",
+      "java",
+      "go"
+    ],
+    "age_days": 0,
+    "fresh": true,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "fc2ec633bd4d": {
+    "company": "Centene",
+    "title": "Senior Manager, Application Development Engineering - Provider Data",
+    "location": "Remote MO",
+    "url": "https://centene.wd5.myworkdayjobs.com/en-US/Centene_External/job/Remote-MO/Senior-Manager--Application-Development-Engineering---Provider-Data_1664765",
+    "description": "Senior Manager, Application Development Engineering - Provider Data",
+    "posted_at": "2026-12-28",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 35,
+    "sponsor_cert": 80.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 0,
+    "fresh": true,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "6dd9762fec3f": {
+    "company": "Rockwell Automation",
+    "title": "LCS Power Platform Developer",
+    "location": "India New Delhi Noida",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/India-New-Delhi-Noida/LCS-Power-Platform-Developer_R26-9079",
+    "description": "LCS Power Platform Developer",
+    "posted_at": "2026-12-22",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 10,
+    "sponsor_cert": 90.0,
+    "match_score": 8,
+    "matched_skills": [],
+    "age_days": 6,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "b1889f69509f": {
+    "company": "Sanofi",
+    "title": "iCare Connect Engineer",
+    "location": "Hyderabad",
+    "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Hyderabad/iCare-Connect-Engineer_R2865965",
+    "description": "iCare Connect Engineer",
+    "posted_at": "2026-12-28",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 19,
+    "sponsor_cert": 78.9,
+    "match_score": 8,
+    "matched_skills": [],
+    "age_days": 0,
+    "fresh": true,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "88fa3b43d53f": {
+    "company": "Zoetis",
+    "title": "Principal Scientist, Bioinformatics and Data Science",
+    "location": "US MI Remote",
+    "url": "https://zoetis.wd5.myworkdayjobs.com/en-US/zoetis/job/US-MI-Remote/Principal-Scientist--Bioinformatics-and-Data-Science_JR00022410-1",
+    "description": "Principal Scientist, Bioinformatics and Data Science",
+    "posted_at": "2026-12-21",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 10,
+    "sponsor_cert": 100.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 7,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "open": true
+  },
+  "7eecb11328cc": {
+    "company": "Premier",
+    "title": "Director Advisory Services Analytics Delivery and Data Engineering",
+    "location": "Remote",
+    "url": "https://premierinc.wd1.myworkdayjobs.com/en-US/External_Professional/job/Remote/Director-Advisory-Services-----Data-Engineering-and-Project-Delivery_R0008487",
+    "description": "Director Advisory Services Analytics Delivery and Data Engineering",
+    "posted_at": "2026-12-22",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 10,
+    "sponsor_cert": 100.0,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 6,
+    "fresh": false,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
     "open": true
   }
 }
