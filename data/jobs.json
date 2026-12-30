@@ -26,7 +26,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -51,217 +51,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-29",
-    "open": true,
-    "contact_email": ""
-  },
-  "7bed96f1b8ca": {
-    "company": "MongoDB",
-    "title": "Senior Data Analyst",
-    "location": "Gurugram",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8237571",
-    "description": "<p>TBD - Posting for EMEA/APAC/ LATAM/ Canada &amp; Mexico</p>",
-    "contact_email": "",
-    "posted_at": "2026-12-22T03:58:56-05:00",
-    "source": "greenhouse",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 44,
-    "sponsor_cert": 81.8,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "open": true
-  },
-  "15cb800718bf": {
-    "company": "Dun & Bradstreet",
-    "title": "DevOps Engineer II (R-20205)",
-    "location": "Hyderabad - India",
-    "url": "https://jobs.lever.co/dnb/a8b36a3b-6e32-47c5-92ab-913674c5d7ea",
-    "description": "Shape the Future with Dun & Bradstreet At Dun & Bradstreet, we believe data has the power to create a better tomorrow. As a global leader in business decisioning data and analytics, we help companies worldwide grow, manage risk, and innovate. Since 1841, businesses have trusted us to turn uncertainty into opportunity. We\u2019re a diverse, global team that values creativity, collaboration, and bold ideas. Are you ready to make an impact and help shape what\u2019s next? Join us! Explore opportunities at dnb.com/careers. Job Summary Dun & Bradstreet is seeking an experienced DevOps Engineer II to join our Strategic Solutions team. This role will focus on designing, implementing, automating, maintaining, and supporting cloud infrastructure for custom-developed customer solutions, primarily on Google Cloud Platform (GCP), while also supporting existing Amazon Web Services (AWS) environments. The ideal candidate brings practical cloud infrastructure, IaC, CI/CD, monitoring, security, and production operations experience, with a strong sense of ownership and an automation-first mindset. Experience with comparable tools is valued; familiarity with every platform in our stack is not expected. You will collaborate with solution architects, developers, QA engineers, security, and cloud platform teams to deliver secure, reliable, scalable, and cost-effective solutions while continuously improving infrastructure stability, deployment efficiency, and operational processes. Key Responsibilities Cloud Infrastructure: Provision, configure, maintain, and troubleshoot GCP infrastructure and support existing AWS environments for custom customer solutions. Infrastructure Automation: Develop and maintain Terraform-based infrastructure provisioning and configuration, following D&B cloud engineering standards. CI/CD and Deployments: Build and support automated pipelines using Harness, GitHub, or equivalent tools; assist with application and container deployments as needed. Networking and Security: Configure and troubleshoot cloud networking, DNS, load balancers, IAM, certificates, and secrets in accordance with enterprise standards. Monitoring and Support: Maintain logging, alerts, and dashboards using Splunk and cloud-native tools; investigate incidents, perform RCA, and implement corrective actions. Reliability and Operations: Support patching, vulnerability remediation, backup, disaster recovery, change management, and on-call production activities. Continuous Improvement: Automate repetitive tasks, improve deployment reliability and efficiency, and contribute to cloud cost optimization. Collaboration and Documentation: Work with architects, developers, QA, security, and platform teams; maintain runbooks and infrastructure documentation, and share technical knowledge. Technical Ownership: Independently manage assigned work, communicate clearly, solve problems proactively, and continue learning relevant cloud and DevOps technologies. Additional duties as assigned. Key Skills a",
-    "contact_email": "",
-    "posted_at": "1797915807842",
-    "source": "lever",
-    "yoe_min": 5,
-    "yoe_max": 8,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 80,
-    "matched_skills": [
-      "python",
-      "go",
-      "aws",
-      "rds",
-      "gcp",
-      "docker"
-    ],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "open": true
-  },
-  "e58ff1c51795": {
-    "company": "Dun & Bradstreet",
-    "title": "Software Engineer II -QA (R-20206)",
-    "location": "Hyderabad - India",
-    "url": "https://jobs.lever.co/dnb/e9deeb62-e89c-434b-a620-cb6b373a8551",
-    "description": "Shape the Future with Dun & Bradstreet At Dun & Bradstreet, we believe data has the power to create a better tomorrow. As a global leader in business decisioning data and analytics, we help companies worldwide grow, manage risk, and innovate. Since 1841, businesses have trusted us to turn uncertainty into opportunity. We\u2019re a diverse, global team that values creativity, collaboration, and bold ideas. Are you ready to make an impact and help shape what\u2019s next? Join us! Explore opportunities at dnb.com/careers. Job Summary Dun & Bradstreet is seeking a hands-on Quality Assurance Engineer II to support applications, tools, and solutions across our Strategic Solutions portfolio, including presales enablement platforms and custom-developed customer solutions. The role focuses on functional testing, test automation, and quality validation across web applications, APIs, and data-driven workflows. You will work closely with developers, business analysts, solution architects, and business stakeholders to understand requirements, identify defects, maintain automated test coverage, and help deliver reliable, high-quality software. We value ownership, analytical thinking, attention to detail, clear communication, and continuous learning. Key Responsibilities Test design and execution: Analyze requirements and acceptance criteria; develop and execute risk-based functional, integration, end-to-end, regression, API, and data-validation tests. Test automation: Build, maintain, and troubleshoot reliable UI and API automated tests, preferably using Playwright, and improve reusable test data, fixtures, and reporting. Automation maintenance: Execute automated smoke and regression suites, investigate failed tests, and maintain stable, reusable automation scripts. Defect management: Document reproducible defects, track them in Jira or equivalent tools, validate fixes, and communicate testing progress and release risks. API and data quality: Validate REST APIs, authentication, error handling, payloads, and data flows using tools such as Postman and SQL. Quality coverage: Perform exploratory and cross-browser testing, assess edge cases, and assist with performance or accessibility checks where relevant. AI-assisted QA: Use approved AI-assisted tools to help draft test cases, explore edge cases, and improve automation, while independently reviewing results and protecting customer data. Collaboration and ownership: Work with development and business teams across presales and customer solutions, maintain test evidence, and independently complete assigned testing within Agile delivery cycles. Continuous improvement: Improve test coverage, maintainability, defect prevention, and feedback speed; share knowledge and support production issue reproduction when required. Additional duties as assigned. Key Skills and Qualifications Must-Have 4\u20136 years of relevant software QA/testing experience, including hands-on test automation and testing through the software delivery lifecycle.",
-    "contact_email": "",
-    "posted_at": "1797916141458",
-    "source": "lever",
-    "yoe_min": 4,
-    "yoe_max": 6,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 84,
-    "matched_skills": [
-      "python",
-      "javascript",
-      "typescript",
-      "java",
-      "sql",
-      "go"
-    ],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "open": true
-  },
-  "8bfecb32e778": {
-    "company": "PAR Tech",
-    "title": "Senior Software Engineer",
-    "location": "Gurugram",
-    "url": "https://jobs.ashbyhq.com/PAR%20Technology/63ccd091-b4be-4553-90ca-e69751798b83",
-    "description": "For over four decades, PAR Technology Corporation (NYSE: PAR) has been a leader in restaurant technology, empowering brands worldwide to create lasting connections with their guests. Our innovative solutions and commitment to excellence provide comprehensive software and hardware that enable seamless experiences and drive growth for over 100,000 restaurants in more than 110 countries. Embracing our \"Better Together\" ethos, we offer Unified Customer Experience solutions, combining point-of-sale, digital ordering, loyalty and back-office software solutions as well as industry-leading hardware and drive-thru offerings. To learn more, visit partech.com http://partech.com or connect with us on LinkedIn https://www.linkedin.com/company/partechnology/, X (formerly Twitter) https://twitter.com/par_tech, Facebook https://www.facebook.com/parpointofsale/, and Instagram https://www.instagram.com/partechnology/. As a Senior Software Engineer \u2013 RoR, Golang, you will architect, build, and scale distributed systems powering mission-critical applications. This is a great opportunity for builders, rebels, and idealists who want to shape technical direction, mentor engineers, and drive backend excellence. What We\u2019re Looking For: 5\u20138 years of backend development experience with deep expertise in RoR, and good to have on Golang Proven track record in designing and scaling microservices architectures Strong grasp of distributed systems, event-driven design, and API architecture Experience building and documenting RESTful APIs and integrating third-party services Hands-on experience with Docker, Kubernetes, and cloud platforms (preferably AWS) Familiarity with OAuth, SSO, JWT, and secure authentication practices Solid understanding of both relational (MySQL) and NoSQL (MongoDB) databases; Snowflake knowledge is a plus Strong communication skills with the ability to work in a global team setup Passion for writing unit, integration, and performance tests With a Side of (Additional Skills): Experience with frontend frameworks like Vue.js or React.js Exposure to observability tools such as Grafana, Prometheus, etc. Prior experience working in high-scale SaaS or enterprise product environments Contributions to open-source or community initiatives Unleash Your Potential: What You Will Be Doing and Owning: Architect and develop complex backend services using Golang Translate product and business requirements into robust technical solutions Own the full lifecycle of services including development, testing, deployment, and maintenance Work with architects and cross-functional teams to design scalable systems Ensure secure, high-performance, and highly available backend infrastructure Mentor junior team members and lead by example through thoughtful code reviews Contribute to a culture of engineering excellence, innovation, and autonomy Interview #1: Phone Screen with Talent Acquisition Team Interview #2: Video Interview with the Technical Teams (via MS Teams / F2F) Interview #",
-    "contact_email": "accommodations@partech.com",
-    "posted_at": "2026-12-22T08:04:05.737+00:00",
-    "source": "ashby",
-    "yoe_min": 5,
-    "yoe_max": 8,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 92,
-    "matched_skills": [
-      "react",
-      "sql",
-      "go",
-      "golang",
-      "rest",
-      "api"
-    ],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "open": true
-  },
-  "3c10e38df606": {
-    "company": "Ping Identity",
-    "title": "Software Quality Assurance Engineer II",
-    "location": "India - Bangalore",
-    "url": "https://job-boards.greenhouse.io/pingidentity/jobs/8990958002",
-    "description": "<div class=\"content-intro\"><p><strong>About Ping Identity:&nbsp;</strong></p> <p>At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp;</p> <p>Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp;</p> <p>While protecting digital identities is at the core of our technology, protecting individual identities is at the core of our culture.&nbsp;<a href=\"https://www.pingidentity.com/en/company/championing-every-identity.html\">We champion every identity.</a> One of our core values, Respect Individuality, reminds us to celebrate differences so you are empowered to bring your authentic self to work.&nbsp;</p> <p>We're headquartered in Denver, Colorado and we have offices and employees around the globe. We serve the largest, most demanding enterprises worldwide, including more than half of the Fortune 100. At Ping Identity, we're changing the way people and businesses think about cybersecurity, digital experiences, and identity and access management.&nbsp;</p></div><p>AI agents have become privileged users: they hold API keys, call internal tools and act without anyone watching. Our team builds the controls that decide what an agent is allowed to do, wherever it runs: non-human identity federated from Kubernetes, CI/CD and SPIFFE/SPIRE rather than stored as keys; a gateway in front of agent traffic; sensors that find undeclared agents on laptops and Kubernetes nodes; connectors into the cloud platforms where agents are created; and inspection of what is actually being sent. In this role you own how we know all of that works, across every surface, against real providers and real agents rather than mocks alone. Much of it sits in front of live customer traffic, so a regression shows up as latency, as a refused call, or as a detection that quietly stops firing. You will report to the Head of Engineering for Agentic Security and work directly with the engineers who build these systems, with product management and with security research.</p> <p><br><br></p> <p>You Will:</p> <p>&nbsp;</p> <p>- Own test strategy and automation across the platform: the gateway in front of agent traffic, the non-human and workload identity layer, the endpoint and Kubernetes sensors, the cloud connectors, and the detection engine.</p> <p>- Build automation that exercises the real thing, with real model providers, real tool servers and real coding agents on real machines. A mock proves a contract; it does not prove a product.</p> <p>- Test what silence hides. Most failures here are quiet: a detector that stops matching, a request allowed because nothing evaluated it, a credential that is writt",
-    "contact_email": "",
-    "posted_at": "2026-12-21T23:24:57-05:00",
-    "source": "greenhouse",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 92,
-    "matched_skills": [
-      "python",
-      "go",
-      "node",
-      "api",
-      "rds",
-      "kubernetes"
-    ],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "open": true
-  },
-  "e7a03301557b": {
-    "company": "Experian",
-    "title": "Senior Manager, Platform Engineering",
-    "location": "Hyderabad, India",
-    "url": "https://jobs.smartrecruiters.com/Experian/744000168453590",
-    "description": "What You'll Do Lead the Oracle ERP Platform Engineering function, owning strategy, operations, modernization, governance, and support across Oracle technologies and cloud platforms. Drive the adoption and optimization of Oracle Cloud Infrastructure (OCI), including architecture, security, automation, disaster recovery, cost management, and cloud governance. Provide technical leadership across Oracle EBS R12, Databases, Autonomous Databases, APEX, GoldenGate, Data Lake, and Analytics platforms, ensuring scalable, secure, and resilient services. Build and maintain cloud-native, highly available platforms using Terraform, Ansible, DevOps, SRE, observability, and automation best practices. Partner with business, engineering, security, audit, and compliance teams to deliver platform solutions aligned with performance, security, compliance, and operational excellence objectives. Lead vendor relationships, platform roadmaps, budgeting, resource planning, and strategic transformation initiatives while mentoring engineering teams and driving continuous improvement. What We're Looking For: Bachelor\u2019s degree in Computer Science, Information Technology, Engineering, or a related discipline, with 12+ years of experience in Oracle Platform Engineering, Infrastructure Engineering, or ERP platforms, including 5+ years leading technical engineering teams. Strong expertise in Oracle Cloud Infrastructure (OCI), Oracle E-Business Suite R12, Oracle Autonomous Databases (ATP/ADW), Oracle Data Lakes, Analytics platforms, Oracle GoldenGate, and Oracle APEX. Deep knowledge of Oracle Database technologies, including 19c/23ai, RAC, Data Guard, RMAN, ASM, OEM, and Disaster Recovery architectures. Experience across OCI, AWS, and Azure, with hands-on expertise in Terraform, Ansible, CI/CD, DevOps practices, automation, API integrations, Python, SQL, and Shell Scripting. Strong stakeholder management, communication, and leadership skills, with experience working across global, geographically distributed teams. ",
-    "posted_at": "2026-12-22T05:41:50.061Z",
-    "source": "smartrecruiters",
-    "yoe_min": 12,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 11,
-    "sponsor_cert": 100.0,
-    "match_score": 64,
-    "matched_skills": [
-      "python",
-      "sql",
-      "go",
-      "api",
-      "aws",
-      "ci/cd"
-    ],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "open": true,
-    "contact_email": ""
-  },
-  "a89a51e4cd51": {
-    "company": "Sutherland",
-    "title": "Engineer - Data & Analytics",
-    "location": "Bengaluru, KA, India",
-    "url": "https://jobs.smartrecruiters.com/Sutherland/744000168472459",
-    "description": "Key Responsibilities on the Client Engagement Pipeline development: Build batch, incremental, CDC and streaming ingestion pipelines from source systems into the Bronze layer using Azure Data Factory and Microsoft Fabric pipelines. Transformation: Develop Silver- and Gold-layer transformations using SQL, PySpark and Spark notebooks, including data cleansing, conformance, enrichment and business-rule logic. Data modelling implementation: Implement dimensional models, Slowly Changing Dimensions (SCDs), surrogate keys and data marts according to the architect\u2019s designs. BI Layer and semantic modelling: Design and implement BI-ready data models, semantic models and reporting datasets on top of the Gold layer. Define facts, dimensions, relationships, hierarchies, measures and KPIs to support business reporting and analytics. Power BI development and enablement: Develop and optimize Power BI datasets/semantic models, DAX measures and reporting data structures. Support Power BI report development, dashboard enablement, row-level security (RLS) and performance optimization in collaboration with BI stakeholders. Embedded quality controls: Integrate data quality (DQ) checks, validation, quarantine and reconciliation into pipelines in partnership with the Senior Data Quality Engineer. Metadata and lineage: Ensure that pipelines and data assets publish metadata and lineage to Microsoft Purview, including traceability across ingestion, transformation, semantic models and reporting layers where supported. Orchestration and automation: Implement scheduling, dependency management, parameterization, error handling and alerting. Performance and cost: Optimize pipelines, SQL queries, partitioning, file formats (Delta/Parquet), semantic models and compute usage for performance and cost efficiency. Security: Apply access controls, data masking, encryption, secure credential management and Power BI row-level security in line with enterprise security standards and best practices. DevOps / DataOps: Maintain code in source control and deploy through CI/CD pipelines, with automated tests and environment promotion. Support version control and controlled deployment of data pipelines, semantic models and Power BI assets where applicable. Operations and knowledge transfer: Support production operations, incident resolution and runbooks, and coach SUTHERLAND engineers so that pipelines, data models and BI assets can be sustained after handover. As an Engineer - Data & Analytics, the candidate should have the following Qualifications & Experience: 4-7 years of experience in data engineering domain with B.E. / B.Tech. / M.Sc. / M.Tech or equivalent. Exposure to analytics engineering and BI enablement. Advanced SQL, Python and PySpark/Spark skills. Hands-on experience with Azure Data Factory, Microsoft Fabric, Databricks or Azure Synapse Analytics. Strong understanding of Lakehouse/Medallion architecture, Delta/Parquet formats and dimensional modelling, including fact and dimensio",
-    "posted_at": "2026-12-22T08:43:49.751Z",
-    "source": "smartrecruiters",
-    "yoe_min": 4,
-    "yoe_max": 7,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 60,
-    "matched_skills": [
-      "python",
-      "sql",
-      "go",
-      "rds",
-      "ci/cd",
-      "data pipeline"
-    ],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -293,7 +83,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "5f1291c58a35": {
@@ -323,7 +113,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "95f374d7c134": {
@@ -354,7 +144,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "b83cfaa1cf4c": {
@@ -385,7 +175,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "1b121e7defe4": {
@@ -415,7 +205,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "461889028bc6": {
@@ -446,7 +236,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "c9db324844e4": {
@@ -477,7 +267,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "68c3b37ff98c": {
@@ -504,36 +294,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "open": true
-  },
-  "4b39716056ec": {
-    "company": "Dun & Bradstreet",
-    "title": "Data Engineer I (R-20408)",
-    "location": "Hyderabad - India",
-    "url": "https://jobs.lever.co/dnb/29bae4fa-f56b-47ad-9e47-4135f3b5f52d",
-    "description": "Shape the Future with Dun & Bradstreet At Dun & Bradstreet, we believe data has the power to create a better tomorrow. As a global leader in business decisioning data and analytics, we help companies worldwide grow, manage risk, and innovate. Since 1841, businesses have trusted us to turn uncertainty into opportunity. We\u2019re a diverse, global team that values creativity, collaboration, and bold ideas. Are you ready to make an impact and help shape what\u2019s next? Join us! Explore opportunities at dnb.com/careers. The Data Engineer I will work as part of an agile team to implement, monitor, and maintain data quality standards and best practices. The role involves managing data transformation processes, optimizing database performance, automating manual tasks, and ensuring data accuracy and completeness. The individual will collaborate with cross-functional teams and stakeholders to drive continuous improvement in data operations and management. Key Roles and Responsibilities : Manage database administration activities, including performance tuning, optimization, and implementation of best practices. Develop, implement, and maintain data quality rules to ensure data accuracy, consistency, and completeness. Design and implement data transformation and maintenance processes. Automate manual processes and develop tools to improve operational efficiency. Establish and maintain coding standards and data management best practices. Evaluate and implement new technologies to enhance data operations. Take end-to-end ownership of data processes and continuous improvement initiatives. Develop and maintain technical documentation, including data dictionaries, data flow diagrams, and data lineage. Collaborate with stakeholders and cross-functional teams to understand business requirements and deliver effective data solutions. Conduct knowledge-sharing sessions with technical and non-technical teams. Key Skills : Required Skills: Bachelor's degree in Computer Science, Information Technology, or a related technical field. 3\u20136 years of relevant experience in Data Engineering, Data Operations, or Data Management. Strong proficiency in SQL, including complex queries, data validation, and performance optimization. Good understanding of data transformation processes, data types, and database management. Experience in data quality management, including data accuracy, consistency, and completeness checks. Knowledge of database administration, performance tuning, and data maintenance. Experience in process automation and developing data management solutions. Strong analytical, problem-solving, communication, and stakeholder management skills. Ability to work independently, take ownership, and collaborate effectively within agile teams. Preferred Skills: Experience with Google BigQuery and Power BI. Understanding of data governance, data lineage, and data management methodologies. Familiarity with Jira and agile project management practices. Knowledge of emerging data technol",
-    "contact_email": "",
-    "posted_at": "1797926149348",
-    "source": "lever",
-    "yoe_min": 3,
-    "yoe_max": 6,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 44,
-    "matched_skills": [
-      "sql",
-      "go",
-      "rds",
-      "bigquery"
-    ],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "2da5a3e59f53": {
@@ -564,17 +325,17 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "0161a1287ef7": {
     "company": "Tailscale",
     "title": "Software Engineer, Backend",
     "location": "Remote (Canada)  +1 more",
-    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766389005",
+    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766345005",
     "description": "<div class=\"content-intro\"><p>Thank you for considering Tailscale. If this job description resonates with you, please apply.&nbsp;<em data-stringify-type=\"italic\">Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. </em><em data-stringify-type=\"italic\">We encourage you to help us break that statistic!</em></p> <p><strong>About Tailscale&nbsp;</strong></p> <p>Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital.</p></div><h3><span style=\"font-size: 12pt;\">About the Role</span></h3> <p>We're hiring backend engineers to build the services behind Tailscale's product: identity, access, logging, APIs, billing and the control plane that coordinates every tailnet. You'll apply once and interview on one shared loop. Then we'll match you to the team that best fits your strengths and interests.</p> <p>You'll own features end to end, from design doc through production and on to what customers actually do with them. You'll work closely with product managers, designers and other engineering teams. We're remote and async-first, so we're looking for people who are self-motivated, write clearly and collaborate well across time zones.</p> <p><strong>How hiring works for this role:</strong> In your application, tell us which teams interest you most. Everyone goes through the same core technical interviews. Your conversations happen with the team (or teams) that best match your background and the preferences you shared.</p> <h3><span style=\"font-size: 12pt;\">Teams you Could Join</span></h3> <ul> <li><strong>API Foundations:</strong> Builds Tailscale's public API and the foundation customers and developers automate against. That covers API design and versioning, authentication and permissions for programmatic access, and integrations like our Terraform provider.</li> <li><strong>Product Logging:</strong> Owns the logs customers rely on for visibility and compliance, including configuration audit logs, network flow logs, and streaming logs into customers' own SIEM and storage.</li> <li><strong>Identity:</strong> Owns how users, groups and services, apps, machines and agents are authenticated and managed, user and group provisioning, org management, and identity for workloads. Authentication, authorization and identity services: SSO (OIDC, SAML, Passkeys), SCIM and Google directory sync, and mapping users to roles and the tailnets they can reach, including multiple tailnets.</li> <li><strong>",
     "contact_email": "",
-    "posted_at": "2026-12-22T10:57:32-05:00",
+    "posted_at": "2026-12-22T10:57:30-05:00",
     "source": "greenhouse",
     "yoe_min": null,
     "yoe_max": null,
@@ -595,7 +356,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "e009c1b826a3": {
@@ -626,7 +387,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "01ae5ee3c5f7": {
@@ -657,7 +418,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "186535ee0149": {
@@ -688,37 +449,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
-    "open": true
-  },
-  "83ff4915c77d": {
-    "company": "Mesh",
-    "title": "Forward Deployed Engineer",
-    "location": "APAC - Remote",
-    "url": "https://job-boards.greenhouse.io/mesh/jobs/5518287008",
-    "description": "<div class=\"content-intro\"><p><strong>About Mesh</strong></p> <p>At Mesh, our mission is to enable consumers to pay and be paid with any asset. Today, trillions of dollars in tokenized assets exist but remain largely unusable for everyday commerce. Mesh is bridging this gap by making crypto payments reliable, useful, and ubiquitous. We combine a powerful orchestration engine with a seamless consumer app to unlock liquidity for the world. Backed by leading investors like SBI, Money Forward, Paradigm, Dragonfly, Galaxy, and PayPal Ventures, we are building the infrastructure for the next era of the global economy. Join us!</p></div><h4><strong>Overview</strong></h4> <p>Mesh is hiring its first Forward Deployed Engineer dedicated to APAC. You'll embed directly with our highest-priority exchange and payments partners across Singapore, Southeast Asia, South Korea, and Japan, shipping production integrations inside their environment rather than scoping them from a distance. This is an individual-contributor role for the foreseeable future. We need someone senior enough to own a strategic account end-to-end, and who wants to stay hands-on rather than move into management.</p> <h4><strong>What You'll Do</strong></h4> <h4><strong>Embed With Partners</strong></h4> <ul> <li>Embed directly inside the engineering teams of Mesh's top APAC exchange and payment partners.</li> <li>Ship production-grade integrations for deposits, on/off-ramp, payments, and settlement against each partner's specific infrastructure, data formats, and compliance constraints</li> <li>Turn fast-moving, often ambiguous partner asks into working code in weeks, not quarters</li> </ul> <h4><strong>Own the Account</strong></h4> <ul> <li>Act as the named technical owner for your assigned partner(s) \u2014 the single point of accountability for getting their integration live and growing</li> <li>Partner closely with Mesh's APAC BD team to scope engagements against expected transaction volume and prioritize the highest-impact work first</li> <li>Navigate regulatory realities specific to APAC markets \u2014 Travel Rule thresholds, VASP frameworks, local licensing constraints \u2014 as part of the integration, not after it ships</li> </ul> <h4><strong>Feed Back Into Core</strong></h4> <ul> <li>Separate what's one-off for a given partner from what will generalize, and hand reusable patterns (broker/exchange rails, monitoring, widget behavior) back to core Engineering</li> <li>Help shape how the FDE function scales in APAC as Mesh's Head of FDE builds out the global team</li> </ul> <h4><strong>Who You Are</strong></h4> <h4><strong>Technical Background</strong></h4> <ul> <li>Senior or staff-level generalist engineer with strong backend/integration experience \u2014 you've owned systems end-to-end, not just a slice of one</li> <li>Comfortable staying an individual contributor despite your seniority: this role is built for someone who wants to keep shipping, not manage a team</li> <li>Fluent in exchange, broker, and pay",
-    "contact_email": "",
-    "posted_at": "2026-12-22T06:18:47-05:00",
-    "source": "greenhouse",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": null,
-    "sponsors_visa": false,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 40,
-    "matched_skills": [
-      "go",
-      "rest",
-      "api",
-      "rds",
-      "rag"
-    ],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "65e5af822608": {
@@ -749,7 +480,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "2da104e5777c": {
@@ -780,7 +511,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "21f452fec8a8": {
@@ -811,7 +542,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "3f657a7db713": {
@@ -842,7 +573,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "f84056b9fd9a": {
@@ -871,7 +602,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "8e1dee29eef8": {
@@ -902,7 +633,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "ca11481a16be": {
@@ -930,10 +661,10 @@
       "aws",
       "rds"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "f8ea8715db7a": {
@@ -960,44 +691,12 @@
       "aws",
       "rds"
     ],
-    "age_days": 6,
-    "fresh": false,
-    "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
-    "open": true,
-    "contact_email": ""
-  },
-  "48a768b7ce65": {
-    "company": "CrowdStrike",
-    "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
-    "location": "Remote - US Only",
-    "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
-    "source_url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
-    "source": "remoteok",
-    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u00e2\u0080\u0099t changed \u00e2\u0080\u0094 we\u00e2\u0080\u0099re here to stop breaches, and we\u00e2\u0080\u0099ve redefined modern security with the world\u00e2\u0080\u0099s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We\u00e2\u0080\u0099re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: CrowdStrike is seeking a Sr. Data Scientist to join our team building the next generation of AI/ML technologies. You will work closely with other scientists, software engineers and product managers to provide technical leadership and strategic direction, while driving hands-on-keyboard innovation in our AI capabilities. You will help shape the technical vision, collaborate with team members, and create impactful LLM-driven applications. This is a unique opportunity to lead groundbreaking developments in AI safety, AI red-teaming, and applied AI deployments that will revolutionize how we interact with AI systems safely. This opportunity is ideal for someone who likes to apply cutting-edge technologies to live cyber-relevant problem sets. What You\u00e2\u0080\u0099ll Do: Work alongside teammates to develop clever, innovative, and efficient solutions to problems in AI safety and cyber detection. Co-develop strategies and implementations for end-to-end research and development: data sourcing, data labeling, advanced modeling, evaluation/benchmarking, and product-ready engineering collaboration. Interoperate with product and engineering teams to ensure that you are designing and building the right solutions: fit-for-purpose, efficient, computable, and maintainable. Intelligently managed trade-offs between accuracy, efficiency, and operational costs of fielded AI/ML models. Make strategic decisions about model architectures, training approaches, and deployment strategies Lead and architect the research strategy for new agents/models, setting the technical direction for the team Drive innovation in LLM-related research and applications in close collaboration with security experts",
-    "contact_email": "recruiting@crowdstrike.com",
-    "posted_at": "2026-12-22T04:00:09+00:00",
-    "yoe_min": 7,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "medium",
-    "sponsors_visa": true,
-    "sponsor_cases": 40,
-    "sponsor_cert": 62.5,
-    "match_score": 68,
-    "matched_skills": [
-      "python",
-      "go",
-      "rds",
-      "llm",
-      "rag",
-      "agent"
-    ],
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
-    "open": true
+    "last_seen": "2026-12-30",
+    "open": true,
+    "contact_email": ""
   },
   "16286c336307": {
     "company": "Freshpaint",
@@ -1020,7 +719,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1045,7 +744,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1070,7 +769,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1095,7 +794,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1120,7 +819,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1145,7 +844,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1170,7 +869,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1195,7 +894,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1222,7 +921,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1247,7 +946,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1272,7 +971,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1297,7 +996,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1322,7 +1021,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1347,7 +1046,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1372,7 +1071,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1397,7 +1096,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1422,7 +1121,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1447,7 +1146,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -1479,7 +1178,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "6e0cb1da6aa1": {
@@ -1509,7 +1208,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "a1aa275c9978": {
@@ -1540,7 +1239,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "0d68189f922a": {
@@ -1568,10 +1267,10 @@
       "api",
       "nosql"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "a9fd55320736": {
@@ -1602,7 +1301,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "d568049df74f": {
@@ -1633,7 +1332,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "0d3bd39923ef": {
@@ -1664,7 +1363,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "5ee5662ec6b5": {
@@ -1695,7 +1394,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "2199323455ad": {
@@ -1726,7 +1425,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "7bc2564eadb7": {
@@ -1757,7 +1456,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "1636239d5f03": {
@@ -1788,7 +1487,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "74fac2709c07": {
@@ -1819,7 +1518,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "c0ac8ad57abd": {
@@ -1850,7 +1549,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "source_url": "https://remotelanders.com/remote-jobs/senior-software-engineer-i-backend-data-aledade-18z16p"
   },
@@ -1882,7 +1581,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "source_url": "https://remotelanders.com/remote-jobs/senior-software-engineer-ii-backend-data-aledade-10sb5v"
   },
@@ -1914,7 +1613,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "source_url": "https://remotelanders.com/remote-jobs/senior-software-engineer-ii-full-stack-aledade-1seyqg"
   },
@@ -1946,7 +1645,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "source_url": "https://remotelanders.com/remote-jobs/software-engineer-ii-front-end-aledade-5uife8"
   },
@@ -1978,7 +1677,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "source_url": "https://remotelanders.com/remote-jobs/software-engineer-ii-backend-data-aledade-iwh2qd"
   },
@@ -2010,7 +1709,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "b492e805ffba": {
@@ -2041,7 +1740,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "2a5bd374f01e": {
@@ -2069,10 +1768,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "8b788121889a": {
@@ -2103,7 +1802,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "32b725f8dbc5": {
@@ -2132,10 +1831,10 @@
       "aws",
       "rds"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "7fc73fa80421": {
@@ -2164,10 +1863,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "49196ef69940": {
@@ -2196,10 +1895,10 @@
       "api",
       "aws"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "ffd5abd2cc6c": {
@@ -2231,7 +1930,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "f7bc67baaada": {
@@ -2255,7 +1954,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2280,7 +1979,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2305,7 +2004,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2330,7 +2029,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2355,7 +2054,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2380,7 +2079,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2405,7 +2104,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2430,7 +2129,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2455,7 +2154,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2480,7 +2179,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2505,7 +2204,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2530,7 +2229,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2555,7 +2254,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2580,7 +2279,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2605,7 +2304,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2630,7 +2329,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2655,7 +2354,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2680,7 +2379,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2705,7 +2404,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2730,7 +2429,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2755,7 +2454,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2780,7 +2479,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2805,7 +2504,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2830,7 +2529,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2855,7 +2554,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2877,10 +2576,10 @@
     "sponsor_cert": null,
     "match_score": 0,
     "matched_skills": [],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2905,7 +2604,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2927,10 +2626,10 @@
     "sponsor_cert": null,
     "match_score": 0,
     "matched_skills": [],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2952,10 +2651,10 @@
     "sponsor_cert": null,
     "match_score": 0,
     "matched_skills": [],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -2980,7 +2679,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3005,7 +2704,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3030,7 +2729,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3055,7 +2754,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3080,7 +2779,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3107,7 +2806,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3132,7 +2831,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3157,7 +2856,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3182,7 +2881,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3209,7 +2908,7 @@
     "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3238,10 +2937,10 @@
       "rest",
       "api"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "1076a160159d": {
@@ -3267,10 +2966,10 @@
       "api",
       "rds"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "f55d0cd119b8": {
@@ -3298,10 +2997,10 @@
       "rest",
       "api"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "0484e39e63d9": {
@@ -3329,10 +3028,10 @@
       "rest",
       "api"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "d1b97f628362": {
@@ -3362,7 +3061,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3390,10 +3089,10 @@
       "java",
       "sql"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3421,10 +3120,10 @@
       "ci/cd",
       "rag"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "976d3f2e0ed1": {
@@ -3453,10 +3152,10 @@
       "rds",
       "gcp"
     ],
-    "age_days": 6,
+    "age_days": 7,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "ff90ae201893": {
@@ -3487,7 +3186,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "692f9f669c5e": {
@@ -3516,7 +3215,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "c0677b45d847": {
@@ -3547,7 +3246,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "a37f014b16af": {
@@ -3571,7 +3270,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3596,7 +3295,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3621,7 +3320,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3646,7 +3345,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3671,7 +3370,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3696,7 +3395,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3721,7 +3420,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3746,7 +3445,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3771,7 +3470,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3796,7 +3495,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3821,7 +3520,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3854,7 +3553,7 @@
     "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "f23858413623": {
@@ -3874,10 +3573,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3907,10 +3606,10 @@
       "aws",
       "rds"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "429117065c4a": {
@@ -3941,7 +3640,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "0c32eeb40d48": {
@@ -3965,7 +3664,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -3990,7 +3689,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4017,7 +3716,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4042,7 +3741,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4067,7 +3766,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4092,7 +3791,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4117,7 +3816,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4142,7 +3841,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4167,7 +3866,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4192,7 +3891,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4217,7 +3916,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4242,7 +3941,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4267,7 +3966,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4292,7 +3991,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4319,7 +4018,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4347,7 +4046,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4372,7 +4071,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4397,7 +4096,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4422,7 +4121,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4447,7 +4146,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4472,7 +4171,7 @@
     "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4501,10 +4200,10 @@
       "rds",
       "kubernetes"
     ],
-    "age_days": 5,
+    "age_days": 6,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "aa997767ae81": {
@@ -4536,7 +4235,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "0b0347ef39b4": {
@@ -4567,7 +4266,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "4df82893c219": {
@@ -4599,7 +4298,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "5e52e4071463": {
@@ -4623,7 +4322,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4648,7 +4347,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4673,7 +4372,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4698,7 +4397,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4723,7 +4422,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4748,7 +4447,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4773,7 +4472,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4798,7 +4497,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4823,7 +4522,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4848,7 +4547,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4875,7 +4574,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4900,7 +4599,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4925,7 +4624,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4950,7 +4649,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -4975,7 +4674,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5002,7 +4701,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5027,7 +4726,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5052,7 +4751,7 @@
     "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5084,7 +4783,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "88e5ffe5b905": {
@@ -5112,10 +4811,10 @@
       "s3",
       "rag"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "ed6351b52bfa": {
@@ -5146,7 +4845,7 @@
     "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "15648fe8c085": {
@@ -5170,7 +4869,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5195,7 +4894,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5220,7 +4919,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5245,7 +4944,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5270,7 +4969,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5295,7 +4994,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5320,7 +5019,7 @@
     "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5352,7 +5051,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "9ad69aba1a24": {
@@ -5383,7 +5082,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "9b5d7d13c5ed": {
@@ -5414,7 +5113,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "08e4ac7101b2": {
@@ -5445,7 +5144,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "bb70b7b6dc8c": {
@@ -5475,7 +5174,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5501,10 +5200,10 @@
       "rds",
       "rag"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "ecd0042a0a81": {
@@ -5535,7 +5234,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "dc9c8b4847af": {
@@ -5560,10 +5259,10 @@
       "rds",
       "agent"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "db4b9e0befea": {
@@ -5591,10 +5290,10 @@
       "aws",
       "rds"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "703875c76192": {
@@ -5620,10 +5319,10 @@
       "claude",
       "rag"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "45ed51e29d72": {
@@ -5655,7 +5354,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "524baf321223": {
@@ -5686,7 +5385,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "13380a8095f9": {
@@ -5717,7 +5416,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "a4ba9ef42d1a": {
@@ -5748,7 +5447,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "6b838e277fbb": {
@@ -5779,7 +5478,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "0ef12d3e9c12": {
@@ -5808,7 +5507,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "e0d567882708": {
@@ -5839,7 +5538,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "6d20e78afef2": {
@@ -5870,7 +5569,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "69230eff1b72": {
@@ -5879,7 +5578,7 @@
     "location": "IND-Hyderabad-Hybrid",
     "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Sr-Engineer_25115280",
     "description": "Sr Engineer",
-    "posted_at": "2026-12-30",
+    "posted_at": "2026-12-29",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -5890,10 +5589,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5903,7 +5602,7 @@
     "location": "IND-Hyderabad-Hybrid",
     "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/IND-Hyderabad-Hybrid/Senior-Full-Stack-Engineer_25113576-1",
     "description": "Senior Full-Stack Engineer",
-    "posted_at": "2026-12-30",
+    "posted_at": "2026-12-29",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -5914,10 +5613,10 @@
     "sponsor_cert": 100.0,
     "match_score": 8,
     "matched_skills": [],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true,
     "contact_email": ""
   },
@@ -5949,7 +5648,7 @@
     "age_days": 0,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "d6932d4c5d0e": {
@@ -5981,7 +5680,7 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
   "11892826b3a3": {
@@ -6013,15 +5712,15 @@
     "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "open": true
   },
-  "e4a2a2da880c": {
-    "company": "PayPal",
-    "title": "Senior Software Engineer-FullStack",
-    "location": "Bangalore, Karnataka, In",
-    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer-FullStack_R0137267",
-    "description": "Senior Software Engineer-FullStack",
+  "221faf473012": {
+    "company": "Salesforce",
+    "title": "Data Engineering SMTS",
+    "location": "India - Bangalore",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Data-Engineering-SMTS_JR373946-1",
+    "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Software Engineering Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn\u2019t a buzzword \u2014 it\u2019s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all. Ready to level-up your career at the company leading workforce transformation in the agentic era? You\u2019re in the right place! Agentforce is the future of AI, and you are the future of Salesforce. What You'll Be Doing & Why It Matters We build the data and AI layer that tells Salesforce how healthy its infrastructure is. Our platform powers HRP360 and ENG360, the engineering-health and production-readiness views leaders use to track incidents, change failure rate, lead time and PR cycle time across hundreds of services. We run a lakehouse on Iceberg, Trino, Airflow and Spark. We expose that data to people and agents through MCP servers and Claude Code skills, and we build with spec-driven, AI-assisted workflows ourselves. You will own the design and delivery of our core data pipelines and the agent-facing interfaces on top of them. You will set the bar for how a small team ships data products with AI agents: dependable pipelines, evals and quality gates, and clear specs that agents can build from. You will mentor engineers earlier in their careers and work with partner teams on ingestion, access and schema contracts. Core Responsibilities & Scope Design and run batch pipelines (Airflow, PySpark) that load Iceberg tables with correct reruns, partition replacement and validated batches Define data contracts and schemas for bring-your-own-metrics ingestion, so any team can publish metrics to the shared platform Build and maintain MCP servers and skills that let agents query our data safely (read-only, governed, least-privilege) Lead spec-driven development: write specs, acceptance criteria and test plans that agents implement against, and review the results Build evaluation and observability for data and agents: freshness, completeness, drift, and checks on agent outputs against a golden set Own reliability: monitoring, alerting and on-call practices for the pipelines behind leadership dashboards Partner with product owners and engineering leaders to turn metric definitions into trustworthy numbers A demonstrated, genuine AI-first approach to engineering \u2014 using AI to move faster, build fluency across the stack, and contribute well beyond your core specialty. Experience using AI tools (e.g., Claude Code, GitHub Copilot, Codex, Cursor, etc.) in development workflows. Advanced prompt engineering skills and the ability to write precise, ",
     "posted_at": "2026-12-30",
     "source": "workday",
     "yoe_min": null,
@@ -6029,140 +5728,121 @@
     "opt_friendly": true,
     "sponsor_tier": "high",
     "sponsors_visa": true,
-    "sponsor_cases": 225,
-    "sponsor_cert": 84.0,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 0,
-    "fresh": true,
-    "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
-    "open": true
-  },
-  "c8fbba0cdb69": {
-    "company": "PayPal",
-    "title": "Senior Software Engineer - Backend (Java))",
-    "location": "Chennai Tamil Nadu India",
-    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Senior-Software-Engineer---Backend--Java--_R0137278",
-    "description": "Senior Software Engineer - Backend (Java))",
-    "posted_at": "2026-12-30",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 225,
-    "sponsor_cert": 84.0,
-    "match_score": 28,
+    "sponsor_cases": 442,
+    "sponsor_cert": 85.3,
+    "match_score": 84,
     "matched_skills": [
-      "java"
+      "go",
+      "rds",
+      "claude",
+      "mcp",
+      "agent",
+      "agentic"
     ],
     "age_days": 0,
     "fresh": true,
-    "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
     "open": true
   },
-  "5c906a2dc392": {
-    "company": "PayPal",
-    "title": "Senior Software Engineer - Fullstack",
-    "location": "Bangalore Karnataka Indi",
-    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer---Fullstack_R0139037-1",
-    "description": "Senior Software Engineer - Fullstack",
-    "posted_at": "2026-12-30",
-    "source": "workday",
-    "yoe_min": null,
+  "c82082d68723": {
+    "company": "Point72",
+    "title": "Software Engineer, Access & Identity Management",
+    "location": "India",
+    "url": "https://boards.greenhouse.io/point72/jobs/9003412002?gh_jid=9003412002",
+    "description": "<p>A CAREER WITH POINT72's TECHNOLOGY TEAM<br>As Point72 reimagines the future of investing, our Technology team is constantly evolving our firm\u2019s IT infrastructure and engineering capabilities, positioning us at the forefront of a rapidly evolving technology landscape. We\u2019re a team of experts who experiment and work to discover new ways to harness open-source solutions, modern cloud architectures, and sophisticated Artificial Intelligence (AI) solutions, while embracing enterprise agile methodologies. Our commitment to building and innovating in the AI space provides the framework intended to drive smarter decision making and enhance how we build and operate our platforms and applications.<br>As a member of Point72\u2019s Technology team, we encourage and support your professional development from day one\u2014helping you advance your technical skills, contribute innovative ideas, and satisfy your own intellectual curiosity\u2014all while delivering real business impact for our multi-billion-dollar global business.<br>WHAT YOU'LL DO<br>\u2022 Design and build secure identity and access management services that protect the firm\u2019s data, applications, and technology platforms<br>\u2022 Develop scalable integrations that automate user provisioning, access changes, approvals, and deprovisioning across the employee lifecycle<br>\u2022 Improve authentication, authorization, and access governance workflows to strengthen security and reduce friction for internal users<br>\u2022 Partner with security, infrastructure, and application teams to translate access requirements into reliable engineering solutions<br>\u2022 Build and maintain application programming interfaces, connectors, and backend services that support enterprise identity capabilities<br>\u2022 Automate operational processes, testing, and deployment workflows to increase resilience and reduce manual effort<br>\u2022 Troubleshoot complex identity issues across applications and systems, identify root causes, and implement durable fixes<br>\u2022 Apply secure coding practices and engineering standards to deliver maintainable, observable, and documented solutions<br>\u2022 Contribute to architecture decisions, design reviews, and continuous improvement across identity platforms and services<br>WHAT'S REQUIRED<br>\u2022 Bachelor's degree in computer science, information technology, mathematics, engineering, or a related field<br>\u2022 2+ years of software engineering experience building and supporting production systems in enterprise environments<br>\u2022 Strong programming skills in at least one modern backend language and experience developing application programming interfaces or integration services<br>\u2022 Experience working with infrastructure services, including networks and servers<br>\u2022 Experience developing, deploying, or troubleshooting applications in Linux environments<br>\u2022 Experience with secure software development practices, automated testing, version control, code reviews, and deployment processes<br>\u2022 Strong understanding of software engineering practices",
+    "contact_email": "",
+    "posted_at": "2026-12-30T01:09:47-05:00",
+    "source": "greenhouse",
+    "yoe_min": 2,
     "yoe_max": null,
     "opt_friendly": true,
-    "sponsor_tier": "high",
+    "sponsor_tier": "medium",
     "sponsors_visa": true,
-    "sponsor_cases": 225,
-    "sponsor_cert": 84.0,
-    "match_score": 20,
-    "matched_skills": [],
+    "sponsor_cases": 18,
+    "sponsor_cert": 61.1,
+    "match_score": 52,
+    "matched_skills": [
+      "go",
+      "api",
+      "rds",
+      "rag"
+    ],
     "age_days": 0,
     "fresh": true,
-    "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
     "open": true
   },
-  "505864709af1": {
-    "company": "Micron Technology",
-    "title": "Sr Data Engineer",
-    "location": "Hyderabad - Phoenix Aqui",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Hyderabad---Phoenix-Aquila-India/Sr-Data-Engineer_JR120884",
-    "description": "Sr Data Engineer",
-    "posted_at": "2026-12-25",
-    "source": "workday",
-    "yoe_min": null,
+  "75dddae6c0d9": {
+    "company": "Zscaler",
+    "title": "Implementation Engineer, SecOps (Exposure Management)",
+    "location": "Bangalore, IND",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321995007",
+    "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform.</p> <p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p><strong>Role</strong></p> <p>We are looking for an Implementation Engineer for our SecOps Exposure Management (Unified Vulnerability Management \u2013 UVM) solution to join our team. This is an on-site role in Bangalore, India (Bagmane Tech Park), reporting to the Manager, Professional Services in the Professional Services Implementation Hub department. You will join a centralized Center of Technical Excellence, partnering with global Solution Architects and Consultants across APJ, EMEA, and the Americas to design, build, and validate the data ingestion, normalization, and customization layers that curate telemetry from security and business tools. Seated desk-side alongside our SecOps Exposure Management R&amp;D, Tiger Teams, and Data Security Support Center of Excellence (CoE), you will bridge post-sales delivery and product engineering to accelerate customer time-to-value and harden platform scalability.</p> <p><strong>What you\u2019ll do (Role Expectations)</strong></p> <ul> <li>Deploy third-party data connectors and ingestion pipelines (Wiz, Qualys, CrowdStrike, Tenable, Intune, AnySource SQS/S3) with asset deduplication and normalization logic across enterprise tenants</li> <li>Build Exposure Management's customization layer using Python scripts, advanced SQL/CEL transformations, custom queries, and executive reporting dashboards aligned to validated customer designs</li> <li>Execute Sandbox/Staging validation, integration QA, platform upgrades, and client User Acceptance Testing (UAT) prior to final sign-off while managing tickets via Jira/Salesforce under DoR/DoD gates</li> <li>Leverage AI tools (such as AI Mapping Genie and Connector Dev Copilot) to accelerate data mapping, script generation, and daily troubleshooting workflows</li> <li>Architect complex ingestion workflows, drive real-time escalation triage with Bangalore R&amp;D, an",
+    "contact_email": "",
+    "posted_at": "2026-12-30T00:21:05-05:00",
+    "source": "greenhouse",
+    "yoe_min": 3,
+    "yoe_max": 5,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 24,
+    "sponsor_cert": 100.0,
+    "match_score": 88,
+    "matched_skills": [
+      "python",
+      "javascript",
+      "java",
+      "sql",
+      "go",
+      "rest"
+    ],
+    "age_days": 0,
+    "fresh": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "open": true
+  },
+  "019eb801b976": {
+    "company": "Zscaler",
+    "title": "Manager, Implementation Engineering - SecOps & Data Security ",
+    "location": "Bangalore, IND",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5321993007",
+    "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform.</p> <p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p><strong>Role</strong>&nbsp;</p> <p>We are looking for a Manager, Implementation Engineering - SecOps &amp; Data Security to join our team. This is an on-site role in Bangalore, India (Bagmane Tech Park), reporting to the Director of Professional Services, SecOps and local India GDC Leadership in the SecOps &amp; Data Security Implementation Hub department. You will lead a specialized, multi-pod team of Professional Service Consultants and Implementation Engineers delivering Unified Vulnerability Management (UVM / Exposure Management). As the foundational leader of this Center of Technical Excellence, you will transform our global implementation delivery into a high-velocity, scalable factory\u2014managing daily technical intake queues across APJ, EMEA, and Americas time zones, enforcing rigorous engineering quality gates, and partnering desk-side with Bangalore-based Exposure Management R&amp;D and Support CoE leadership to turn field deployment insights into rapid product innovations.</p> <p><strong>What you\u2019ll do (Role Expectations)</strong></p> <ul> <li>Manage the centralized global implementation factory across two dedicated technical pods overseeing daily Asana, Jira, and Salesforce task queues, backlog prioritization, capacity planning, global shift coverage, and operational SLAs across APJ, EMEA, and AMS engagements</li> <li>Enforce strict \"No Ticket, No Work\" intake discipline and Definition of Ready (DoR) / Definition of Done (DoD) quality gates while driving operational efficiency, task turnaround velocity, first-time-right deployment quality, and billable utilization metrics</li> <li>Recruit, onboard, and develop a high-performing engineering team, owning full people management\u2014including 1:1s, performance appraisals, compensation reviews, promotions, and administrative approvals\u2014alongside persistent UVM training sandbox labs an",
+    "contact_email": "",
+    "posted_at": "2026-12-30T00:26:10-05:00",
+    "source": "greenhouse",
+    "yoe_min": 7,
     "yoe_max": null,
     "opt_friendly": true,
-    "sponsor_tier": "high",
+    "sponsor_tier": "medium",
     "sponsors_visa": true,
-    "sponsor_cases": 80,
-    "sponsor_cert": 96.2,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 5,
-    "fresh": false,
-    "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "sponsor_cases": 24,
+    "sponsor_cert": 100.0,
+    "match_score": 100,
+    "matched_skills": [
+      "python",
+      "javascript",
+      "java",
+      "sql",
+      "go",
+      "rest"
+    ],
+    "age_days": 0,
+    "fresh": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
     "open": true
   },
-  "068b463ee7d2": {
-    "company": "Micron Technology",
-    "title": "SR ENGINEER, DATA",
-    "location": "Hyderabad - Phoenix Aqui",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Hyderabad---Phoenix-Aquila-India/SR-ENGINEER--DATA_JR120905-1",
-    "description": "SR ENGINEER, DATA",
-    "posted_at": "2026-12-25",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 80,
-    "sponsor_cert": 96.2,
-    "match_score": 20,
-    "matched_skills": [],
-    "age_days": 5,
-    "fresh": false,
-    "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
-    "open": true
-  },
-  "7f6f116e294f": {
-    "company": "Micron Technology",
-    "title": "Senior  RTL design engineer",
-    "location": "Hyderabad - Phoenix Aqui",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Hyderabad---Phoenix-Aquila-India/Senior--RTL-design-engineer_JR120663",
-    "description": "Senior  RTL design engineer",
-    "posted_at": "2026-12-24",
-    "source": "workday",
-    "yoe_min": null,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": 80,
-    "sponsor_cert": 96.2,
-    "match_score": 8,
-    "matched_skills": [],
-    "age_days": 6,
-    "fresh": false,
-    "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
-    "open": true
-  },
-  "1fb483691ed5": {
-    "company": "Morgan Stanley",
-    "title": "Lead Java Developer - Vice President - Software Engineering",
-    "location": "Mumbai, India",
-    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Java-Developer---Vice-President---Software-Engineering_PT-JR038769-1",
-    "description": "Lead Java Developer - Vice President - Software Engineering",
-    "posted_at": "2026-12-23",
+  "cce0baa1c567": {
+    "company": "The Hartford",
+    "title": "Lead Software Engineer/Guidewire",
+    "location": "India GCC-Puppalaguda Vi",
+    "url": "https://thehartford.wd5.myworkdayjobs.com/en-US/Careers_External/job/India-GCC-Puppalaguda-Village/Lead-Software-Engineer-Guidewire_R2628244",
+    "description": "Lead Software Engineer/Guidewire",
+    "posted_at": "2026-12-30",
     "source": "workday",
     "yoe_min": null,
     "yoe_max": null,
@@ -6171,14 +5851,137 @@
     "sponsors_visa": true,
     "sponsor_cases": 18,
     "sponsor_cert": 100.0,
-    "match_score": 28,
-    "matched_skills": [
-      "java"
-    ],
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 0,
+    "fresh": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "open": true
+  },
+  "ccdca0250a2d": {
+    "company": "F5",
+    "title": "Software Development Engineer - III",
+    "location": "Hyderabad (SEZ)",
+    "url": "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Hyderabad-SEZ/Software-Development-Engineer---III_RP1039643",
+    "description": "Software Development Engineer - III",
+    "posted_at": "2026-12-27",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 34,
+    "sponsor_cert": 82.4,
+    "match_score": 20,
+    "matched_skills": [],
+    "age_days": 3,
+    "fresh": false,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "open": true
+  },
+  "50bdfe1d9896": {
+    "company": "F5",
+    "title": "Cloud Infrastructure / Platform Engineer - FinOps",
+    "location": "Hyderabad (SEZ)",
+    "url": "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Hyderabad-SEZ/Cloud-Infrastructure---Platform-Engineer---FinOps_RP1039790",
+    "description": "Cloud Infrastructure / Platform Engineer - FinOps",
+    "posted_at": "2026-12-23",
+    "source": "workday",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 34,
+    "sponsor_cert": 82.4,
+    "match_score": 8,
+    "matched_skills": [],
     "age_days": 7,
     "fresh": false,
-    "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "open": true
+  },
+  "50695d69330f": {
+    "company": "Brown University Health",
+    "title": "EHRI Engineer II",
+    "location": "Remote",
+    "url": "https://brownhealth.wd12.myworkdayjobs.com/en-US/External_Careers/job/Remote/EHRI-Engineer-II_JR-112756",
+    "description": "SUMMARY: Under general supervision of the IS EHRI Services Manager, installing, managing, and monitoring all Epic and Citrix infrastructure. Installing, configuring, testing, and maintaining operating systems, application software and system management tools. Assist Applications Systems Analysts, IT Operations Engineers, and others in resolving complex internal control systems problems. Brown University Health employees are expected to successfully role model the organization's values of Compassion, Accountability, Respect, and Excellence as these values guide our everyday actions with patients, customers and one another. In addition to our values, all employees are expected to demonstrate the core Success Factors which tell us how we work together and how we get things done. The core Success Factors include: Instill Trust and Value Differences Patient and Community Focus and Collaborate PRINCIPAL DUTIES AND RESPONSIBILITIES: Brown University Health employees are expected to successfully role model the organization\u2019s values of Compassion, Accountability, Respect, and Excellence as these guide our everyday actions with patients, customers and one another. The candidate will be responsible for the implementation of Epic solutions, leading Epic projects, and mentoring junior engineers. Epic Architecture - Design and architect scalable, secure, and reliable Epic solutions Manage upgrades of assigned applications with Epic by setting timelines, maintaining continuous communication, and addressing any issues. Optimization: Optimize Epic infrastructure for performance, cost-efficiency, and security. Monitoring: Administer, configure, and monitor all servers and infrastructure which support our Epic EMR as needed. Troubleshooting: Resolve complex issues related to Epic infrastructure and applications. Project Leadership: Lead Epic projects from conception to completion, ensuring timely delivery and adherence to best practices. Mentorship: Mentor and guide junior Epic engineers, fostering a collaborative and innovative team environment. Documentation: Create and maintain comprehensive documentation of Epic systems and processes. Security: Implement and manage advanced security measures to protect Epic environments. Support - Take part in regular on-call rotation. Performs other duties as assigned. EDUCATION: High School Diploma Required. A degree in computer science, engineering, or a related field is strongly preferred. Certification on a major technology platform is preferred. Epic certification must be obtained in the first year of employment. Epic Operational Database Administrator or Epic Certified Systems Administrator certification is preferred. EXPERIENCE: 7-10 years of experience in Epic computing or related fields. Prior Epic Engineering roles preferred. Possesses understanding of cloud platforms such as AWS, Azure, or Google Cloud. Technical Skills: Strong knowledge of Epic architecture, automation tools, and security best practices. Knowledge ",
+    "posted_at": "2026-12-30",
+    "source": "workday",
+    "yoe_min": 7,
+    "yoe_max": 10,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 21,
+    "sponsor_cert": 57.1,
+    "match_score": 24,
+    "matched_skills": [
+      "go",
+      "aws"
+    ],
+    "age_days": 0,
+    "fresh": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "open": true
+  },
+  "f988c551d369": {
+    "company": "Corpay",
+    "title": "Java Assoicate Software Engineer",
+    "location": "Nagpur - Payables",
+    "url": "https://corpay.wd103.myworkdayjobs.com/en-US/ext_001/job/Nagpur---Payables/Java-Assoicate-Software-Engineer_R10399-2",
+    "description": "Your role Java Associate Software Engineer What you'll be doing Roles & Responsibilities Provide technical support for the onboarding of new Corpay Complete customers, including application setup, configuration, testing, and issue resolution. Investigate verified application issues within defined timelines, based on their priority and customer impact. Analyze software issues, identify appropriate resolutions, and ensure the integrity of the Corpay Complete application for the wider customer base. Assist with API, ERP, and third-party integrations, including data mapping, interface testing, and validation. Develop, test, and maintain Java-based application components and interfaces in line with design, coding standards, and technical specifications. Prepare unit test cases, perform unit testing, support defect resolution, and document test results. Create clear technical support documentation and provide timely updates while following the defined escalation process. Work closely with product, design, QA, development, support, and customer onboarding teams to deliver effective solutions. Assist with effort estimates and monitor assigned work against the plan; raise risks or blockers promptly. Provide technical support and guidance to users and colleagues as required. Demonstrate willingness to learn new technologies, tools, and business processes relevant to Corpay Complete. Be available to work in shifts, including off-hours meetings, when required to support customers and global teams. Qualifications & Skills Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field. 0-1 years of relevant experience in Java development, software support, or application implementation. Foundational knowledge of Java programming and Spring Framework. Working knowledge of PostgreSQL or MySQL databases and RESTful and SOAP web services. Exposure to API, ERP, or financial technology integrations is preferred. Good analytical, troubleshooting, and problem-solving skills. Proficient written and verbal communication skills in English. Key Attributes of the Ideal Candidate Customer-focused and service-oriented mindset Strong attention to detail and willingness to learn Ability to prioritize work and meet agreed timelines Collaborative approach and clear communication skills Flexible and dependable when shift support is required About Corpay About Corpay Corpay is a global technology organization that is leading the future of commercial payments with a culture of innovation that drives us to constantly create new and better ways to pay. Our specialized payment solutions help businesses control, simplify, and secure payment for fuel, general payables, toll and lodging expenses. Millions of people in over 80 countries around the world use our solutions for their payments. At Corpay, we are committed to fostering an inclusive and respectful workplace where employees are valued for their diverse perspectives, experiences, and contributions.",
+    "posted_at": "2026-12-30",
+    "source": "workday",
+    "yoe_min": 0,
+    "yoe_max": 1,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 10,
+    "sponsor_cert": 100.0,
+    "match_score": 100,
+    "matched_skills": [
+      "java",
+      "sql",
+      "go",
+      "rest",
+      "api",
+      "postgresql"
+    ],
+    "age_days": 0,
+    "fresh": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "open": true
+  },
+  "bde86825aa50": {
+    "company": "NucleusTeq",
+    "title": "Senior AI Engineer",
+    "location": "Bangalore, IN",
+    "url": "https://nucleusteq.breezy.hr/p/0a6edc976d03-senior-ai-engineer",
+    "description": "",
+    "posted_at": "2026-12-30T10:49:56.731Z",
+    "source": "breezy",
+    "yoe_min": null,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": null,
+    "sponsors_visa": false,
+    "sponsor_cases": null,
+    "sponsor_cert": null,
+    "match_score": 12,
+    "matched_skills": [],
+    "age_days": 0,
+    "fresh": true,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
     "open": true
   }
 }
