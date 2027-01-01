@@ -206,8 +206,8 @@
       "ci/cd",
       "rag"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-23",
     "last_seen": "2027-01-01",
     "open": true,
@@ -340,37 +340,6 @@
     "last_seen": "2027-01-01",
     "open": true,
     "source_url": "https://remotelanders.com/remote-jobs/software-engineer-ii-backend-data-aledade-iwh2qd"
-  },
-  "ff90ae201893": {
-    "company": "Toast",
-    "title": "Software Engineer II, Backend",
-    "location": "Remote - Canada",
-    "url": "https://careers.toasttab.com/jobs?gh_jid=8395672",
-    "description": "<p>Toast is driven by building the all-in-one restaurant platform that helps restaurants operate their business, increase sales, engage guests, and keep employees happy. Toast helps restaurants adapt, take control, and get back to what they do best : building the businesses they love. Toast connects employees, operations, and guests on a reliable, easy-to-use platform so restaurateurs can stay one step ahead of a rapidly evolving hospitality market.<br>Toast has grown into a leading hospitality software company in the United States and is now setting its sights on the next stage of its journey : global expansion.</p> <p><strong>Are you bready* for a change?</strong></p> <p>We are hiring for the \u2018International Payments\u2019 team, that helps lead Toast in its journey for global expansion to different geographies &amp; markets. This team helps fuel Toast\u2019s expansion by developing&nbsp; &amp; supporting a strong payments foundation.</p> <p>As a Software Engineer II on this&nbsp; team, you would get to build, innovate and upscale the next generation of our software solutions, with a Global first mindset, working closely with UX/PM/QA and customers to deliver the most value that fits our customers market and culture.&nbsp;</p> <p><strong>About this </strong><strong><em>roll</em></strong><strong>* (Responsibilities)&nbsp;</strong></p> <ul> <li>Design, build, deploy, and maintain highly resilient and scalable features across Toast\u2019s FinTech platform.</li> <li>Participate in complex projects that may span multiple teams &amp; systems.</li> <li>Collaborate with PM, UX &amp; QA, and other engineers, on the development of new features &amp; products.</li> <li>Collaborate with peer engineers, and participate in code reviews.</li> <li>Follow best practices for SDLC &amp; CI/CD life-cycles.</li> <li>Ensure quality by building automated testing for changes.</li> <li>Roll* features out to customers, ensuring successful delivery and operation, including monitoring for success and/or failures.</li> </ul> <p><strong>Do you have the right </strong><strong><em>ingredients*</em></strong><strong>? (Requirements)</strong></p> <ul> <li>2+ years experience building backend services and RESTFUL APIs.</li> <li>Proficiency in Strongly Typed Languages such as Java, Kotlin etc.&nbsp;</li> <li>Experience building with microservices architecture, understanding of modularity, reliability and observability.</li> <li>Proficiency with databases, understanding of distributed datastores and knowledge of when to use what.</li> <li>Strong foundations in data structures &amp; algorithms.</li> <li>Passion for building great software products.</li> <li>You demonstrate humility, empathy and an eagerness to learn.</li> <li>Deep understanding of testing, quality, and proficiency in SDLC&nbsp; best practices.</li> <li>Proficiency in testing applications &amp; delivering high-quality, reliable apps to production.</li> <li>Experience working with Cloud Infrastructure (AWS or similar) is a plus.</li> ",
-    "contact_email": "candidateaccommodations@toasttab.com",
-    "posted_at": "2026-12-24T10:23:00-05:00",
-    "source": "greenhouse",
-    "yoe_min": 2,
-    "yoe_max": null,
-    "opt_friendly": true,
-    "sponsor_tier": "high",
-    "sponsors_visa": true,
-    "sponsor_cases": null,
-    "sponsor_cert": null,
-    "match_score": 100,
-    "matched_skills": [
-      "react",
-      "java",
-      "go",
-      "rest",
-      "api",
-      "postgres"
-    ],
-    "age_days": 7,
-    "fresh": false,
-    "first_seen": "2026-12-24",
-    "last_seen": "2027-01-01",
-    "open": true
   },
   "f23858413623": {
     "company": "AECOM",
@@ -1533,7 +1502,7 @@
       "api",
       "llm"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-27",
     "last_seen": "2027-01-01",
@@ -1595,7 +1564,7 @@
       "kubernetes",
       "langchain"
     ],
-    "age_days": 4,
+    "age_days": 5,
     "fresh": false,
     "first_seen": "2026-12-27",
     "last_seen": "2027-01-01",
@@ -1801,7 +1770,7 @@
       "go",
       "golang"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-28",
     "last_seen": "2027-01-01",
@@ -2075,8 +2044,8 @@
       "rag",
       "agent"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-29",
     "last_seen": "2027-01-01",
     "open": true
@@ -2106,8 +2075,8 @@
       "sql",
       "go"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-29",
     "last_seen": "2027-01-01",
     "open": true
@@ -2137,8 +2106,8 @@
       "go",
       "node"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-29",
     "last_seen": "2027-01-01",
     "open": true
@@ -2168,8 +2137,8 @@
       "go",
       "node"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-29",
     "last_seen": "2027-01-01",
     "open": true
@@ -2197,8 +2166,8 @@
       "aws",
       "rag"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-29",
     "last_seen": "2027-01-01",
     "open": true
@@ -2228,8 +2197,8 @@
       "go",
       "rest"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-29",
     "last_seen": "2027-01-01",
     "open": true
@@ -2259,8 +2228,8 @@
       "rds",
       "claude"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-29",
     "last_seen": "2027-01-01",
     "open": true
@@ -2338,8 +2307,8 @@
       "gcp",
       "rag"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-29",
     "last_seen": "2027-01-01",
     "open": true
@@ -2370,7 +2339,7 @@
       "aws",
       "rds"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
     "last_seen": "2027-01-01",
@@ -2402,7 +2371,7 @@
       "rag",
       "css"
     ],
-    "age_days": 3,
+    "age_days": 4,
     "fresh": false,
     "first_seen": "2026-12-29",
     "last_seen": "2027-01-01",
@@ -2553,12 +2522,12 @@
   "5202b39315e9": {
     "company": "Nvidia",
     "title": "System Software Engineer",
-    "location": "Remote - US Only  +1 more",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/System-Software-Engineer_JR2032388",
-    "description": "System Software Engineer",
-    "posted_at": "2026-12-28",
-    "source": "workday",
-    "yoe_min": null,
+    "location": "Remote - US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+    "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It\u00e2\u0080\u0099s a unique legacy of innovation that\u00e2\u0080\u0099s fueled by great technology\u00e2\u0080\u0094and amazing people. Today, we\u00e2\u0080\u0099re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what\u00e2\u0080\u0099s never been done before takes vision, innovation, and the world\u00e2\u0080\u0099s best talent. As an NVIDIAN, you\u00e2\u0080\u0099ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. We are looking for a System Software Engineer to join our Linux kernel team and improve the performance, reliability, and scalability of GPU-accelerated computing. You will help develop kernel and operating system capabilities that support AI and high-performance computing workloads across large-scale infrastructure. Working alongside experienced engineers, you will gain hands-on experience with accelerated computing hardware and software and collaborate with specialists in operating systems, CPUs, networking, storage, and GPU computing. What you'll be doing: Develop and validate Linux kernel and OS features for GPU-accelerated infrastructure, with guidance from experienced engineers. Build tools, tests, and microbenchmarks to identify performance bottlenecks, reproduce failures, and validate improvements. Investigate issues across kernel, driver, and user-space boundaries and contribute fixes. Participate in design discussions and code reviews, and prepare patches for internal or upstream projects. Help develop tracing and monitoring capabilities for accelerated workloads. Collaborate with software and hardware teams to improve at-scale systems. What we need to see: BS in Computer Science, Computer Engineering, or a related technical field, or equivalent experience. 3+ years of relevant systems software experience, including Linux development, or equivalent experience through substantial projects, internships, or research. Strong C programming skills and familiarity with Python or Bash. A solid understanding of operating system fundamentals, including processes, threads, virtual memory, synchronization, and system calls. Hands-on experience developing and debugging software on Linux. Familiarity with one or more areas such as networking, filesystems, storage, memory management, or device drivers. An understanding of performance measurement and the ability to design tests, interpret results, and validate changes. Strong problem-solving skills, curiosity, and a willingness to learn unfamiliar systems. Clear written and verbal communication and the ability to work effectively with a distributed engineering team. Ways to stand out from the crowd: Contributions to the Linux kernel or other open-source systems projects, and experience with Linux tracin",
+    "posted_at": "2026-12-29T15:15:03+00:00",
+    "source": "remoteok",
+    "yoe_min": 3,
     "yoe_max": null,
     "opt_friendly": true,
     "sponsor_tier": "high",
@@ -2567,7 +2536,7 @@
     "sponsor_cert": 99.6,
     "match_score": 20,
     "matched_skills": [],
-    "age_days": 4,
+    "age_days": 3,
     "fresh": false,
     "first_seen": "2026-12-30",
     "last_seen": "2027-01-01",
@@ -2597,7 +2566,7 @@
       "aws",
       "rds"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
     "last_seen": "2027-01-01",
@@ -2627,7 +2596,7 @@
       "agent",
       "agentic"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
     "last_seen": "2027-01-01",
@@ -2684,7 +2653,7 @@
       "api",
       "aws"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
     "last_seen": "2027-01-01",
@@ -2715,7 +2684,7 @@
       "spring boot",
       "rest"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
     "last_seen": "2027-01-01",
@@ -2776,7 +2745,7 @@
       "node",
       "node.js"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-30",
     "last_seen": "2027-01-01",
@@ -2858,8 +2827,8 @@
       "postgres",
       "redis"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-30",
     "last_seen": "2027-01-01",
     "open": true
@@ -2890,8 +2859,8 @@
       "kubernetes",
       "llm"
     ],
-    "age_days": 2,
-    "fresh": true,
+    "age_days": 3,
+    "fresh": false,
     "first_seen": "2026-12-30",
     "last_seen": "2027-01-01",
     "open": true
@@ -3070,7 +3039,7 @@
       "api",
       "aws"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
     "last_seen": "2027-01-01",
@@ -3098,7 +3067,7 @@
       "rag",
       "agent"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
     "last_seen": "2027-01-01",
@@ -3130,7 +3099,7 @@
       "agent",
       "agentic"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-31",
     "last_seen": "2027-01-01",
@@ -3159,7 +3128,7 @@
       "rest",
       "rds"
     ],
-    "age_days": 1,
+    "age_days": 2,
     "fresh": true,
     "first_seen": "2026-12-31",
     "last_seen": "2027-01-01",
@@ -3189,7 +3158,7 @@
       "api",
       "rag"
     ],
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "first_seen": "2026-12-31",
     "last_seen": "2027-01-01",
@@ -3255,28 +3224,95 @@
     "last_seen": "2027-01-01",
     "open": true
   },
-  "29e4faf8b980": {
-    "company": "Micron Technology",
-    "title": "SR ENGINEER",
-    "location": "Hyderabad - Phoenix Aqui",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Hyderabad---Phoenix-Aquila-India/SR-ENGINEER_JR109668",
-    "description": "SR ENGINEER",
-    "posted_at": "2026-12-31",
-    "source": "workday",
-    "yoe_min": null,
+  "3e231201dd3c": {
+    "company": "Cohere Health",
+    "title": "Sr. Software Engineer",
+    "location": "Hyderabad, Telangana, In",
+    "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8232377003",
+    "description": "<p><strong>Opportunity Overview:</strong></p> <p>Cohere Health is at the forefront of leveraging artificial intelligence (AI) to transform prior authorization, shifting from transaction-based processes to creating elevated care journeys. By integrating AI into healthcare decisioning, we aim to improve efficiency, reduce costs, and ultimately enhance patient care. This is a unique opportunity to join our rapidly growing Clinical Intelligence team, where you\u2019ll work on building impactful healthcare technologies that streamline and optimize the prior authorization process using AI/ML and Advanced Rules Engines.</p> <p><strong>What you\u2019ll do:</strong></p> <ul> <li>Contribute to the functional &amp; technical roadmap for the team, working alongside cross-functional teams to deliver high-impact deterministic rules-based and AI-driven healthcare automation solutions.</li> <li>Actively support the technical design process, bringing your expertise and analysis to help make data-driven decisions</li> <li>Continuously discover, understand, and implement new technologies &amp; services to maximize development efficiency</li> <li>Contribute heavily to feature design, development, testing, and delivery of our cloud platform and web applications</li> <li>Support all parts of our platform from the database to the frontend</li> <li>Drive daily engineering release once 2-4 times a month</li> <li>Perform production support duties 1-2 times a year.&nbsp;</li> </ul> <p><strong>ISMS roles and responsibilities:</strong></p> <ul> <li>Good knowledge of Information practices.</li> <li>Assist the manager in all the information security activities implementation and maintenance process.</li> <li>Ensuring the&nbsp; team and imparted with Competence related to Information security</li> <li>Responsible for implementation of security policies and procedures and report any issues to the Information Security Manager.</li> </ul> <p><strong>What we looking for:</strong></p> <ul> <li>You have experience working on software development teams, building and deploying full stack web applications</li> <li>You are passionate about building quality products and want to own product development end-to-end, with excellent design and development standards</li> <li>You can collaborate closely with teammates in product and design to build applications providing healthcare practitioners with the highest quality user experience</li> <li>You have experience with common software development practices such as version control, unit testing, and CI/CD</li> <li>You are a team player and are interested in working at a fast-paced startup environment</li> </ul> <p><strong>Required Qualifications:</strong></p> <ul> <li>Bachelor's degree or higher in Computer Science, software engineering, or equivalent experience in the field.</li> <li>Minimum of 6 - 8 years of <em>full time</em> experience in software development lifecycle, required Proficiency with Java/Groovy or Python</li> <li>Experience building applic",
+    "contact_email": "",
+    "posted_at": "2026-12-31T02:48:38-05:00",
+    "source": "greenhouse",
+    "yoe_min": 6,
+    "yoe_max": 8,
+    "opt_friendly": true,
+    "sponsor_tier": "medium",
+    "sponsors_visa": true,
+    "sponsor_cases": 12,
+    "sponsor_cert": 100.0,
+    "match_score": 100,
+    "matched_skills": [
+      "python",
+      "javascript",
+      "typescript",
+      "react",
+      "java",
+      "sql"
+    ],
+    "age_days": 1,
+    "fresh": true,
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "open": true
+  },
+  "4f314ca6234a": {
+    "company": "NVIDIA",
+    "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+    "location": "Remote - US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+    "source": "remoteok",
+    "description": "NVIDIA\u00e2\u0080\u0099s Enterprise Products Group (EPG) is looking for a Cybersecurity AI Product Software Engineer to turn advances in AI into valuable new cybersecurity products, research, and field initiatives. You will combine hands-on software engineering, deep cybersecurity expertise, and product judgment to identify important security problems, build new approaches, kickstart new efforts, and discover which ideas deserve further investment. You will help create an innovation hub for AI-powered cybersecurity, incubating ideas jointly with partners in industry, academia, government, and open-source communities. Working closely with NVIDIA\u00e2\u0080\u0099s applied research, engineering, field operations, and developer relations teams, you will connect emerging capabilities to real security needs. This role spans discovery, experimentation, product definition, and early delivery, turning promising concepts into validated efforts that can grow into long-term products. What You\u00e2\u0080\u0099ll Be Doing: Identify where AI agents and models can improve cybersecurity outcomes, enable new capabilities, change the economics of existing approaches, or improve the effectiveness of cybersecurity operations.\u00c2 Collaborate with security practitioners, researchers, engineers, and NVIDIA\u00e2\u0080\u0099s partner ecosystem to develop new cybersecurity applications to address emerging threats. Develop new approaches to vulnerability discovery and remediation, threat detection and investigation, incident response, AI safety and security, and expanding the cyber capabilities of frontier open models.\u00c2 Develop software, collaborate on hardware, integrate models and security tools, define roadmaps, and create working prototypes, agents, evaluation systems, reference implementations, and field demonstrations. Establish new engineering and product teams to turn validated concepts into maintainable capabilities, with clear architecture, integration plans, and go-to-market approaches. Contribute technical input to cybersecurity policy and advise relevant security, privacy, and legal partners on data use, responsible deployment, the latest security research findings, and dual-use considerations.\u00c2 Participate in relevant industry forums, working groups, and standards bodies, collaborating with colleagues focused on cybersecurity to develop practical contributions and put emerging insights into practice. What We Need To See: 12+ years of relevant experience MSEE or Computer Science (or equivalent experience) Deep cybersecurity expertise grounded in practical experience building, researching, deploying, or operating security capabilities in cyber domains such as application or cloud security, vulnerability research, threat detection, incident response, or red teaming.\u00c2 Strong AI-empowered software engineering skills, including experience building reliable services, data pipelines, integrations, and systems that support successful products. Extensive knowledge of the AI cybersecurity industry, including product categories,",
+    "contact_email": "",
+    "posted_at": "2026-12-31T15:00:04+00:00",
+    "yoe_min": 12,
     "yoe_max": null,
     "opt_friendly": true,
     "sponsor_tier": "high",
     "sponsors_visa": true,
-    "sponsor_cases": 80,
-    "sponsor_cert": 96.2,
-    "match_score": 8,
-    "matched_skills": [],
+    "sponsor_cases": 460,
+    "sponsor_cert": 99.6,
+    "match_score": 60,
+    "matched_skills": [
+      "go",
+      "rest",
+      "rds",
+      "agent",
+      "data pipeline"
+    ],
     "age_days": 1,
     "fresh": true,
-    "first_seen": "2026-12-31",
+    "first_seen": "2027-01-01",
     "last_seen": "2027-01-01",
-    "open": true,
-    "contact_email": ""
+    "open": true
+  },
+  "88cc8b3a8688": {
+    "company": "NVIDIA",
+    "title": "Senior Perception Software Engineer",
+    "location": "Remote - US Only",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+    "source_url": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+    "source": "remoteok",
+    "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It\u00e2\u0080\u0099s a unique legacy of innovation that\u00e2\u0080\u0099s fueled by great technology\u00e2\u0080\u0094and amazing people. Today, we\u00e2\u0080\u0099re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what\u00e2\u0080\u0099s never been done before takes vision, innovation, and the world\u00e2\u0080\u0099s best talent. As an NVIDIAN, you\u00e2\u0080\u0099ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. Intelligent machines powered by Artificial Intelligence computers that can learn, reason and interact with people are no longer science fiction. GPU Deep Learning has provided the foundation for machines to learn, perceive, reason and solve problems. Now, NVIDIA\u00e2\u0080\u0099s GPU runs Deep Learning algorithms, simulating human intelligence, and acts as the brain of computers, robots and self-driving cars that can perceive and understand the world. We are now looking for a passionate Software Engineer to design, develop, and productize NVIDIA's autonomous driving solutions. As a member of our perception team, you will build world-class perception solutions. You will design and implement perception SW component and be challenged to improve robustness, efficiency, reusability of the software component working closely with the world class perception engineers and researchers. What you'll be doing: Execute full software development life cycle (SDLC). Write well-designed, testable code. Integrate perception (but not limited) software components into a fully functional software system. Develop software verification plans and quality assurance procedures. Document and maintain software functionality. Solve, debug and upgrade existing systems. Stay in sync with project plans and industry standards Deploy state-of-the art perception DNN models to embedded platforms. Analyze and improve the system using both real and synthetic benchmark data. What we need to see: BS, MS or PhD in Computer Science or related fields (or equivalent experience). Proven work experience (12+ years) on embedded platforms for real-time applications as a Software Engineer or Software Developer Strong programming skills in C++ and Python. Experience with test-driven development. Experience with disciplined, design based approach to software development. Proficiency in software engineering tools. Ability to document requirements and specifications. Outstanding communication and collaboration skills as we work as a tightly-knit team, always discussing and learning from each other. Ways to stand out from the crowd: Experience with CUDA / SIMD Hands on background in deploying DNN models to embedded platforms for real-time applications. Hands-on experience in using simulated / synthetic data to improve",
+    "contact_email": "",
+    "posted_at": "2026-12-31T14:45:03+00:00",
+    "yoe_min": 12,
+    "yoe_max": null,
+    "opt_friendly": true,
+    "sponsor_tier": "high",
+    "sponsors_visa": true,
+    "sponsor_cases": 460,
+    "sponsor_cert": 99.6,
+    "match_score": 44,
+    "matched_skills": [
+      "python",
+      "go",
+      "rds"
+    ],
+    "age_days": 1,
+    "fresh": true,
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "open": true
   }
 }
